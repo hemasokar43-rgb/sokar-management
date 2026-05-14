@@ -1,0 +1,3837 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="SokarManagement – أنظمة تشغيل الشبكات وحلول إدارة مراكز الألعاب بتراخيص دائمة">
+    <meta name="keywords" content="CCBoot, CCDISK, Smartlaunch, Gizmo, Remote Desktop, Printer Sharing, PS4, سوفت بلايستيشن, تحميل العاب PS4">
+    <meta name="author" content="SokarManagement">
+    <meta name="theme-color" content="#000000">
+    <meta name="robots" content="index, follow">
+    <meta name="format-detection" content="telephone=no">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SokarManagement">
+    <meta property="og:title" content="SokarManagement | CCBoot, CCDISK, Smartlaunch, Gizmo">
+    <meta property="og:description" content="SokarManagement - Gaming center, diskless boot, PS4 and internet cafe management solutions.">
+    <meta property="og:image" content="assets/backgrounds/internet-cafe-hero-bg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="assets/backgrounds/internet-cafe-hero-bg.jpg">
+    <link rel="canonical" href="./">
+    <!-- Security & Performance Headers -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Preload Performance -->
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>SokarManagement | أنظمة CCBoot, CCDISK, Smartlaunch, Gizmo</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2360a5fa'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 8 L88 24 L88 52 C88 74 72 88 50 95 C28 88 12 74 12 52 L12 24 Z' fill='url(%23g)'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-size='38' font-family='Arial' font-weight='bold' fill='white'%3ES%3C/text%3E%3C/svg%3E">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Dropdown Navigation */
+        .nav-dropdown { position: relative; }
+        .nav-dropdown-toggle { display: flex; align-items: center; gap: 4px; cursor: pointer; touch-action: manipulation; }
+        .nav-dropdown-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 8px);
+            right: 0;
+            background: rgba(10,10,20,0.97);
+            border: 1px solid rgba(59,130,246,0.25);
+            border-radius: 10px;
+            min-width: 220px;
+            padding: 6px 0;
+            z-index: 9999;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+            list-style: none;
+        }
+        .nav-dropdown-menu li { padding: 0; }
+        .nav-dropdown-menu li a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 16px;
+            color: #ccc !important;
+            font-size: 0.88rem;
+            text-decoration: none;
+            transition: background 0.15s, color 0.15s;
+            white-space: nowrap;
+        }
+        .nav-dropdown-menu li a:hover { background: rgba(59,130,246,0.15); color: #60a5fa !important; }
+        .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+        .nav-dropdown.open .nav-dropdown-menu { display: block; }
+        .nav-dropdown-menu li a i { width: 16px; text-align: center; color: #3b82f6; font-size: 0.8rem; }
+        .nav-dropdown-menu { transition: max-height 0.25s ease, opacity 0.25s ease; }
+        @media (max-width: 900px) {
+            .nav-dropdown-menu {
+                position: static;
+                width: 100%;
+                background: transparent;
+                border: none;
+                box-shadow: none;
+                padding-left: 0.8rem;
+                max-height: 0;
+                overflow: hidden;
+                opacity: 0;
+                display: flex;
+                flex-direction: column;
+            }
+            .nav-dropdown.open .nav-dropdown-menu {
+                max-height: 999px;
+                opacity: 1;
+            }
+            .nav-dropdown-menu li a {
+                padding-left: 1rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            }
+            .nav-dropdown-menu li:last-child a { border-bottom: none; }
+        }
+        /* PC Games price fix */
+        .price-zero::after { content: " – سعر خاص (تواصل معنا)"; font-size: 0.75rem; color: #aaa; display: block; font-weight: normal; }
+    </style>
+<style>
+/* ===== variables.css ===== */
+/* SokarMangment design tokens and base reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #000000;
+            --primary-dark: #111111;
+            --secondary: #1a1a1a;
+            --accent: #2c2c2c;
+            --accent-light: #3a3a3a;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --dark: #0a0a0a;
+            --light: #f8fafc;
+            --gray: #9ca3af;
+            --gray-light: #374151;
+            --gradient-1: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.5);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.6);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.7);
+            --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.8);
+            --radius-md: 1rem;
+            --radius-lg: 1.5rem;
+            --ps-blue: #003791;
+            --ps-gradient: linear-gradient(135deg, #003791 0%, #1a5db0 100%);
+        }
+        :root {
+    --neon-cyan: #00e5ff;
+    --neon-blue: #3b82f6;
+    --neon-violet: #8b5cf6;
+    --surface-glass: rgba(7, 12, 28, 0.72);
+    --surface-glass-strong: rgba(8, 14, 32, 0.88);
+    --border-glow: rgba(0, 229, 255, 0.28);
+    --text-soft: rgba(255, 255, 255, 0.76);
+    --container: min(1180px, calc(100% - 32px));
+    --ease-premium: cubic-bezier(.2,.8,.2,1);
+}
+html {
+    scroll-behavior: smooth;
+    text-size-adjust: 100%;
+}
+body {
+    font-family: 'Cairo', 'Inter', sans-serif;
+    background: #020611;
+    color: #fff;
+    direction: rtl;
+    line-height: 1.5;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+img, video {
+    max-width: 100%;
+}
+img {
+    content-visibility: auto;
+}
+html, body {
+    min-width: 100%;
+    overflow-x: hidden;
+}
+::selection {
+    background: rgba(0, 229, 255, 0.28);
+    color: #ffffff;
+}
+
+/* ===== style.css ===== */
+body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -4;
+            pointer-events: none;
+            background:
+                radial-gradient(circle at 16% 22%, rgba(59, 130, 246, 0.22), transparent 28%),
+                radial-gradient(circle at 82% 10%, rgba(14, 165, 233, 0.18), transparent 30%),
+                linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.92));
+        }
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -3;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(59,130,246,0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(59,130,246,0.08) 1px, transparent 1px);
+            background-size: 82px 82px;
+            transform: perspective(720px) rotateX(58deg) translateY(23%);
+            transform-origin: center bottom;
+            opacity: 0.34;
+            mask-image: linear-gradient(to bottom, transparent, black 44%, transparent);
+        }
+        
+        .animated-background {
+            position: fixed;
+            inset: 0;
+            z-index: -5;
+            overflow: hidden;
+            background: #020611;
+        }
+        .bg-video {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            opacity: 1.0;
+            filter: saturate(1.25) contrast(1.08);
+            mix-blend-mode: normal;
+        }
+        .bg-video video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .animated-background::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(180deg, rgba(2,6,17,0.03), rgba(2,6,17,0.06));
+            opacity: 0.22;
+            transform: scale(1.02) translate3d(0,0,0);
+            animation: cinematicDrift 18s ease-in-out infinite alternate;
+        }
+        .animated-background::after {
+            content: "";
+            position: absolute;
+            inset: -20%;
+            z-index: 2;
+            background:
+                radial-gradient(circle at 18% 22%, rgba(0,212,255,0.34), transparent 18%),
+                radial-gradient(circle at 78% 18%, rgba(59,130,246,0.24), transparent 22%),
+                radial-gradient(circle at 58% 92%, rgba(124,58,237,0.22), transparent 28%);
+            filter: blur(22px);
+            opacity: 0.72;
+            animation: auroraShift 13s ease-in-out infinite alternate;
+        }
+        .bg-grid {
+            position: absolute;
+            inset: 38% -8% -28%;
+            z-index: 3;
+            background-image:
+                linear-gradient(rgba(0,212,255,0.18) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,212,255,0.18) 1px, transparent 1px);
+            background-size: 72px 72px;
+            transform: perspective(760px) rotateX(63deg);
+            transform-origin: center top;
+            opacity: 0.42;
+            animation: gridCruise 8s linear infinite;
+            mask-image: linear-gradient(to bottom, transparent, black 22%, transparent 92%);
+        }
+        .bg-rings {
+            position: absolute;
+            z-index: 3;
+            width: 620px;
+            height: 620px;
+            top: 10%;
+            left: 8%;
+            border-radius: 50%;
+            border: 1px solid rgba(0,212,255,0.26);
+            box-shadow:
+                inset 0 0 0 54px rgba(0, 102, 255, 0.025),
+                inset 0 0 0 116px rgba(0, 212, 255, 0.035),
+                0 0 72px rgba(0, 132, 255, 0.18);
+            animation: slowRotate 28s linear infinite;
+        }
+        .bg-rings::before,
+        .bg-rings::after {
+            content: "";
+            position: absolute;
+            inset: 13%;
+            border-radius: 50%;
+            border: 1px dashed rgba(96,165,250,0.28);
+        }
+        .bg-rings::after {
+            inset: 28%;
+            border-style: solid;
+            border-color: rgba(0,212,255,0.18);
+        }
+        .bg-beam {
+            position: absolute;
+            z-index: 4;
+            width: 58vw;
+            height: 3px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, transparent, rgba(0,212,255,0.95), rgba(59,130,246,0.65), transparent);
+            box-shadow: 0 0 28px rgba(0,212,255,0.8);
+            opacity: 0.5;
+            transform: rotate(-18deg);
+            animation: beamSweep 7.5s ease-in-out infinite;
+        }
+        .beam-one { top: 22%; right: -16%; animation-delay: -1s; }
+        .beam-two { top: 72%; left: -18%; transform: rotate(-12deg); animation-delay: -4s; }
+        
+        
+        
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.16)),
+                radial-gradient(circle at 50% 18%, rgba(0, 212, 255, 0.08), transparent 38%);
+            z-index: -1;
+        }
+        
+        body[dir="ltr"] {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+        body[dir="ltr"] .container,
+        body[dir="ltr"] .navbar,
+        body[dir="ltr"] .product-info,
+        body[dir="ltr"] .features-list li,
+        body[dir="ltr"] .service-content,
+        body[dir="ltr"] .faq-item,
+        body[dir="ltr"] .step-card,
+        body[dir="ltr"] .pricing-card { text-align: left; }
+        body[dir="ltr"] .product-badge { right: auto; left: 1rem; }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #111; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #3b82f6; border-radius: 10px; }
+
+        .header {
+            background: rgba(2, 7, 18, 0.74);
+            backdrop-filter: blur(18px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(59,130,246,0.22);
+            padding: 0.8rem 0;
+            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+        }
+        .assistant-pricing-note {
+            position: relative;
+            margin: 2.5rem auto 1.5rem;
+            max-width: 340px;
+            padding: 1rem 1.1rem;
+            border-radius: 1.25rem;
+            background: rgba(12, 18, 34, 0.92);
+            border: 1px solid rgba(59, 130, 246, 0.22);
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28);
+            backdrop-filter: blur(16px);
+            z-index: 1;
+            text-align: center;
+        }
+        .assistant-pricing-note span {
+            display: block;
+            color: #7dd3fc;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .pricing-grid,
+        .pricing-card.pricing-note {
+            display: none !important;
+        }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .logo { display: flex; align-items: center; gap: 0.75rem; }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            filter: drop-shadow(0 0 8px #3b82f6);
+            animation: gentleFloat 3s infinite;
+        }
+        .logo h1 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 0;
+            letter-spacing: -0.01em;
+            line-height: 1;
+            background: linear-gradient(135deg, #ffffff 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+        }
+        .logo p {
+            margin: 0;
+            font-size: 0.65rem;
+            font-weight: 500;
+            color: #94a3b8;
+            line-height: 1.4;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+        
+        .menu-toggle { display: none; flex-direction: column; gap: 0.35rem; cursor: pointer; background: none; border: none; color: #cbd5e1; font-size: 1.3rem; transition: color 0.3s ease; }
+        .menu-toggle:hover { color: #00d4ff; }
+        .menu-toggle i { display: block; }
+        
+        .nav-links { display: flex; list-style: none; gap: 0.5rem; align-items: center; margin: 0; padding: 0; }
+        .nav-links li { margin: 0; }
+        .nav-links a { display: inline-flex; align-items: center; gap: 0.4rem; color: #cbd5e1; text-decoration: none; font-size: 0.95rem; transition: color 0.3s ease; }
+        .nav-links a:hover { color: #00d4ff; }
+        
+        .lang-switch { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.5rem 1rem; background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 999px; color: #cbd5e1; cursor: pointer; font-size: 0.95rem; transition: 0.3s; }
+        .lang-switch:hover { background: #3b82f6; transform: scale(1.02); }
+        .cart-btn { background: #2c2c2c; padding: 0.5rem 1.2rem; border-radius: 2rem; display: flex; align-items: center; gap: 0.6rem; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        .cart-btn:hover { transform: scale(1.05); background: #3a3a3a; }
+        .hero { text-align: center; padding: 3rem 0 2.5rem; position: relative; z-index: 1; overflow: hidden; }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 1.5rem max(1.5rem, 7vw);
+            z-index: -1;
+            border: 1px solid rgba(96, 165, 250, 0.24);
+            border-radius: 28px;
+            background: linear-gradient(135deg, rgba(2, 12, 31, 0.55), rgba(0, 0, 0, 0.16));
+            box-shadow: 0 28px 100px rgba(0, 122, 255, 0.15), inset 0 1px 0 rgba(255,255,255,0.08);
+            transform: perspective(1000px) rotateX(2deg);
+        }
+        .hero h1 { font-size: clamp(2.2rem, 6vw, 4.8rem); line-height: 1.08; font-weight: 800; background: linear-gradient(135deg, #ffffff 0%, #dff6ff 35%, #00d4ff 68%, #3b82f6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 1rem; text-shadow: 0 20px 70px rgba(0, 212, 255, 0.22); }
+        .hero p { font-size: 1.3rem; opacity: 0.9; margin-bottom: 2rem; }
+        .btn-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn { padding: 0.8rem 2rem; border-radius: 3rem; font-weight: 600; transition: 0.3s; display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; cursor: pointer; border: none; }
+        .btn-primary { background: #3b82f6; color: white; }
+        .btn-outline { background: transparent; border: 2px solid #3b82f6; color: white; }
+        .btn-primary:hover { background: #2563eb; transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+        .btn-outline:hover { background: #3b82f6; transform: translateY(-3px); }
+        .section { padding: 4rem 0; position: relative; z-index: 1; }
+        .section.bg-light { background: rgba(2, 8, 23, 0.72); backdrop-filter: blur(10px); border-block: 1px solid rgba(59,130,246,0.12); }
+        .section-title { text-align: center; font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .section-desc { text-align: center; color: var(--gray); margin-bottom: 3rem; }
+        
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 2rem; perspective: 1200px; }
+        .product-card { background: linear-gradient(145deg, rgba(9, 20, 44, 0.92), rgba(4, 8, 18, 0.96)); backdrop-filter: blur(14px); border-radius: 18px; overflow: hidden; transition: transform 0.45s ease, box-shadow 0.45s ease, border-color 0.45s ease; box-shadow: 0 24px 70px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.08); position: relative; border: 1px solid rgba(96,165,250,0.22); transform-style: preserve-3d; }
+        .product-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,0.16), transparent 32%, rgba(0,212,255,0.12) 68%, transparent); opacity: 0; transition: 0.45s; pointer-events: none; z-index: 1; }
+        .product-card:hover { transform: translateY(-14px) rotateX(3deg) rotateY(-3deg); box-shadow: 0 34px 90px rgba(0, 99, 255, 0.28), 0 22px 44px rgba(0,0,0,0.7); border-color: rgba(0, 212, 255, 0.78); }
+        .product-card:hover::before { opacity: 1; }
+        .product-img { height: 238px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 0%, rgba(0, 212, 255, 0.2), transparent 48%), linear-gradient(145deg, #071326, #030711); overflow: hidden; position: relative; border-bottom: 1px solid rgba(96,165,250,0.18); }
+        .product-img::after { content: ""; position: absolute; inset: auto 8% 0; height: 36px; background: radial-gradient(ellipse at center, rgba(0,212,255,0.42), transparent 68%); filter: blur(8px); }
+        .product-img img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.5s ease, filter 0.5s ease; }
+        .product-card:hover .product-img img { transform: scale(1.08) translateZ(18px); filter: saturate(1.15) contrast(1.06); }
+        .product-badge { position: absolute; top: 1rem; right: 1rem; background: linear-gradient(135deg, #00d4ff, #2563eb); color: white; padding: 0.35rem 1rem; border-radius: 2rem; font-size: 0.75rem; font-weight: bold; z-index: 2; box-shadow: 0 8px 24px rgba(0, 132, 255, 0.35); }
+        body[dir="ltr"] .product-badge { right: auto; left: 1rem; }
+        .product-info { padding: 1.5rem; }
+        .product-info h3 { font-size: 1.4rem; margin-bottom: 0.5rem; color: #fff; }
+        .product-desc { color: #aaa; font-size: 0.9rem; margin-bottom: 1rem; line-height: 1.5; }
+        .product-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1rem; }
+        .price { font-size: 1.8rem; font-weight: 800; color: #3b82f6; }
+        .price-note { color: #38bdf8; font-weight: 700; margin-bottom: 0.4rem; }
+        .period { font-size: 0.8rem; color: #aaa; background: #1f1f1f; padding: 0.2rem 0.6rem; border-radius: 2rem; }
+        .features-list { list-style: none; margin: 1rem 0; font-size: 0.85rem; }
+        .features-list li { margin-bottom: 0.4rem; display: flex; align-items: center; gap: 0.5rem; color: #bbb; }
+        .buy-btn { width: 100%; background: #2c2c2c; border: none; padding: 0.8rem; border-radius: 2rem; color: white; font-weight: 600; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; gap: 0.6rem; }
+        .buy-btn:hover { background: #3b82f6; transform: scale(0.98); }
+
+        /* Service Cards */
+        .service-grid, .steps-grid, .pricing-grid, .faq-grid, .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .service-card, .step-card, .pricing-card, .benefit-card {
+            background: linear-gradient(145deg, rgba(8, 18, 38, 0.88), rgba(5, 7, 14, 0.94));
+            backdrop-filter: blur(12px);
+            border-radius: 18px;
+            padding: 1.8rem;
+            border: 1px solid rgba(96,165,250,0.18);
+            transition: 0.3s;
+            box-shadow: 0 20px 58px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255,255,255,0.06);
+        }
+        .service-card:hover, .step-card:hover, .pricing-card:hover, .benefit-card:hover {
+            transform: translateY(-8px) scale(1.01);
+            border-color: rgba(0, 212, 255, 0.65);
+            box-shadow: 0 28px 74px rgba(0, 97, 255, 0.2), inset 0 1px 0 rgba(255,255,255,0.08);
+        }
+        .service-icon, .step-icon, .benefit-icon { font-size: 2.5rem; margin-bottom: 1rem; display: inline-block; }
+        .service-card h3, .step-card h3, .pricing-card h3, .benefit-card h3 { font-size: 1.3rem; margin-bottom: 1rem; color: #3b82f6; }
+        .service-card p, .step-card p, .benefit-card p { color: #aaa; font-size: 0.9rem; line-height: 1.6; }
+        .pricing-card .price-big { font-size: 2.2rem; font-weight: 800; color: #3b82f6; margin: 1rem 0; }
+
+        .service-explain-grid, .visual-gallery {
+            display: grid;
+            gap: 1.4rem;
+            margin-top: 2rem;
+        }
+        .service-explain-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+        .explain-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 18px;
+            min-height: 260px;
+            border: 1px solid rgba(0, 212, 255, 0.22);
+            background: rgba(4, 10, 23, 0.86);
+            box-shadow: 0 24px 76px rgba(0, 0, 0, 0.42);
+        }
+        .explain-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.52;
+            transition: transform 0.55s ease, opacity 0.55s ease;
+        }
+        .explain-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(2, 6, 17, 0.08), rgba(2, 6, 17, 0.9));
+        }
+        .explain-card:hover img { transform: scale(1.08); opacity: 0.68; }
+        .explain-content {
+            position: relative;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.45rem;
+        }
+        .explain-content span {
+            color: #67e8f9;
+            font-size: 0.82rem;
+            font-weight: 700;
+            letter-spacing: 0;
+        }
+        .explain-content h3 {
+            color: #fff;
+            font-size: 1.35rem;
+            margin: 0.45rem 0 0.55rem;
+        }
+        .explain-content p {
+            color: #d7e7ff;
+            font-size: 0.92rem;
+            line-height: 1.75;
+        }
+        .visual-gallery {
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        }
+        .visual-card {
+            overflow: hidden;
+            border-radius: 16px;
+            background: linear-gradient(145deg, rgba(8, 18, 38, 0.9), rgba(5, 7, 14, 0.96));
+            border: 1px solid rgba(96,165,250,0.18);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.36);
+        }
+        .visual-card.large { grid-column: span 2; }
+        .visual-card img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .visual-card:hover img { transform: scale(1.045); }
+        .visual-caption {
+            padding: 1rem 1.1rem 1.15rem;
+        }
+        .visual-caption h3 {
+            color: #fff;
+            font-size: 1.05rem;
+            margin-bottom: 0.3rem;
+        }
+        .visual-caption p {
+            color: #a9c1df;
+            font-size: 0.86rem;
+            line-height: 1.55;
+        }
+        .service-media {
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+            gap: 1.6rem;
+            align-items: stretch;
+            margin: 2rem 0;
+            border-radius: 18px;
+            overflow: hidden;
+            background: linear-gradient(145deg, rgba(6, 16, 36, 0.88), rgba(3, 7, 16, 0.96));
+            border: 1px solid rgba(96,165,250,0.2);
+            box-shadow: 0 24px 74px rgba(0,0,0,0.36), inset 0 1px 0 rgba(255,255,255,0.06);
+        }
+        .service-media.reverse { grid-template-columns: minmax(280px, 0.92fr) minmax(0, 1.08fr); }
+        .service-media.reverse .service-media-image { order: 2; }
+        .service-media-image {
+            min-height: 280px;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-media-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transform: scale(1.01);
+            transition: transform 0.55s ease;
+        }
+        .service-media:hover .service-media-image img { transform: scale(1.07); }
+        .service-media-image::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, rgba(0,0,0,0.08), rgba(0,212,255,0.12));
+        }
+        .service-media-copy {
+            padding: 1.6rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .service-media-copy span {
+            color: #67e8f9;
+            font-weight: 700;
+            font-size: 0.82rem;
+        }
+        .service-media-copy h3 {
+            color: #fff;
+            font-size: 1.45rem;
+            margin: 0.45rem 0 0.65rem;
+        }
+        .service-media-copy p {
+            color: #cbdcf4;
+            line-height: 1.8;
+            font-size: 0.96rem;
+        }
+        .service-media-list {
+            margin-top: 1rem;
+            display: grid;
+            gap: 0.55rem;
+            color: #dbeafe;
+            font-size: 0.9rem;
+        }
+        
+        /* PS4 Section خاص */
+        .ps4-section {
+            background:
+                linear-gradient(135deg, rgba(0, 55, 145, 0.34), rgba(0, 0, 0, 0.82)),
+                radial-gradient(circle at 18% 42%, rgba(0, 212, 255, 0.13), transparent 34%);
+            border-top: 1px solid rgba(0, 212, 255, 0.35);
+            border-bottom: 1px solid rgba(0, 212, 255, 0.26);
+        }
+        .ps4-card {
+            background: rgba(0, 55, 145, 0.2);
+            backdrop-filter: blur(4px);
+            border: 1px solid #1a5db0;
+        }
+        .ps4-card .price-big { color: #3b82f6; }
+        .ps4-badge {
+            background: #003791;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 2rem; margin-top: 2rem; }
+        .contact-card { background: linear-gradient(145deg, rgba(8, 18, 38, 0.85), rgba(5, 7, 14, 0.94)); backdrop-filter: blur(12px); border-radius: 18px; padding: 2rem; text-align: center; transition: 0.3s; border: 1px solid rgba(96,165,250,0.18); box-shadow: 0 18px 54px rgba(0,0,0,0.3); }
+        .contact-card:hover { transform: translateY(-8px); background: rgba(255,255,255,0.09); border-color: rgba(0, 212, 255, 0.6); }
+        .paypal-link, .payhip-link { background: #2c2c2c; display: inline-block; margin-top: 1rem; padding: 0.8rem 2rem; border-radius: 3rem; color: white; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .paypal-link:hover, .payhip-link:hover { transform: scale(1.05); background: #3b82f6; }
+        
+        .cart-sidebar { position: fixed; top: 0; left: -450px; width: 450px; height: 100%; background: #0a0a0a; color: #fff; z-index: 2000; transition: 0.3s ease; box-shadow: -5px 0 20px rgba(0,0,0,0.8); padding: 1.5rem; overflow-y: auto; border-left: 1px solid #2a2a2a; }
+        .cart-sidebar.open { left: 0; }
+        .cart-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #2a2a2a; padding-bottom: 1rem; }
+        .cart-item { display: flex; gap: 1rem; align-items: center; padding: 1rem; background: #111; border-radius: var(--radius-md); margin-bottom: 0.8rem; border: 1px solid #2a2a2a; }
+        .cart-item-img { width: 50px; height: 50px; object-fit: contain; }
+        .cart-total { font-size: 1.5rem; font-weight: bold; text-align: center; margin: 1rem 0; }
+        
+        .footer { background: rgba(5, 5, 5, 0.95); backdrop-filter: blur(4px); padding: 3rem 0 1rem; color: #aaa; border-top: 1px solid #1a1a1a; }
+        
+        @media (max-width: 900px) { 
+            .menu-toggle { display: block; } 
+            .nav-links { display: none; width: 100%; flex-direction: column; background: rgba(2, 7, 18, 0.96); padding: 1rem; border-radius: 1rem; margin-top: 1rem; border: 1px solid rgba(96,165,250,0.18); } 
+            .nav-links.active { display: flex; }
+            .nav-links a { font-size: 1rem; }
+            .product-card:hover { transform: translateY(-10px); }
+            .visual-card.large { grid-column: span 1; }
+            .service-media,
+            .service-media.reverse { grid-template-columns: 1fr; }
+            .service-media.reverse .service-media-image { order: 0; }
+        }
+        @media (max-width: 550px) { 
+            .cart-sidebar { width: 100%; left: -100%;} 
+            .hero h1 { font-size: 2rem; } 
+            .logo-icon { width: 36px; height: 36px; }
+            .hero { padding: 2rem 0 1.5rem; }
+            .hero::before { inset: 0.75rem; border-radius: 18px; }
+            .product-img { height: 205px; }
+            .visual-card.large { grid-column: span 1; }
+        }
+        [data-aos] { transition-timing-function: cubic-bezier(0.2, 0.9, 0.4, 1.1); }
+        .urgent-badge {
+            background: #ef4444;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+        .faq-item { background: rgba(7, 16, 34, 0.92); border-radius: var(--radius-md); margin-bottom: 1rem; overflow: hidden; border: 1px solid rgba(96,165,250,0.16); }
+        .faq-question { padding: 1.2rem; font-size: 1.1rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: rgba(10, 24, 51, 0.72); }
+        .faq-question:hover { background: #222; }
+        .faq-answer { padding: 0 1.2rem; max-height: 0; overflow: hidden; transition: 0.3s ease; color: #aaa; line-height: 1.6; }
+        .faq-item.active .faq-answer { padding: 0 1.2rem 1.2rem 1.2rem; max-height: 300px; }
+        .faq-question i { transition: 0.3s; }
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+        .cta-box { background: linear-gradient(135deg, rgba(26, 26, 26, 0.95), rgba(10, 10, 10, 0.95)); backdrop-filter: blur(4px); border: 2px solid #3b82f6; border-radius: var(--radius-lg); padding: 3rem 2rem; text-align: center; margin-top: 3rem; }
+        .contact-info { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem; }
+        .contact-info a { color: #3b82f6; text-decoration: none; font-size: 1.1rem; }
+        @media (prefers-reduced-motion: reduce) {
+            .animated-background::before,
+            .animated-background::after,
+            .bg-grid,
+            .bg-rings,
+            .bg-beam,
+            .logo-icon {
+                animation: none !important;
+            }
+        }
+/* Premium cyber gaming polish */
+.container { width: var(--container); }
+.header {
+    background: linear-gradient(180deg, rgba(2, 6, 17, .82), rgba(2, 6, 17, .48));
+    border-bottom: 1px solid rgba(0, 229, 255, .16);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+/* .header-top removed */
+/* .top-icons removed */
+/* .top-actions removed */
+.top-badge {
+    background: rgba(2, 6, 17, 0.6);
+    color: #a5f3fc;
+}
+.navbar { gap: clamp(.75rem, 1.8vw, 1.5rem); }
+.nav-links a,
+.lang-switch,
+.cart-btn,
+.btn,
+.buy-btn {
+    touch-action: manipulation;
+    transition: transform .25s var(--ease-premium), border-color .25s var(--ease-premium), box-shadow .25s var(--ease-premium), background .25s var(--ease-premium), color .25s var(--ease-premium);
+}
+.nav-links a:hover,
+.lang-switch:hover,
+.cart-btn:hover { transform: translate3d(0, -2px, 0); }
+.hero {
+    min-height: min(860px, 100svh);
+    display: grid;
+    align-items: center;
+    padding-top: clamp(7rem, 12vh, 10rem);
+    padding-bottom: clamp(3rem, 8vh, 6rem);
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(2,6,17,.88), rgba(2,6,17,.44) 48%, rgba(2,6,17,.88)),
+        radial-gradient(circle at 68% 35%, rgba(0,229,255,.14), transparent 34%);
+    z-index: -1;
+}
+.hero-panel {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 2.4rem;
+    align-items: center;
+}
+.hero-copy {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 2.4rem 2.2rem 1.8rem;
+    background: rgba(4, 10, 23, 0.78);
+    border: 1px solid rgba(0, 229, 255, 0.18);
+    border-radius: 28px;
+    box-shadow: 0 32px 110px rgba(0, 0, 0, 0.42);
+    backdrop-filter: blur(18px);
+    animation: scaleIn 0.8s ease-out;
+}
+.hero-copy h1 {
+    margin-bottom: 1.25rem;
+    font-size: clamp(2.6rem, 4.5vw, 4rem);
+    line-height: 1.02;
+    animation: fadeInUp 0.8s ease-out 0.2s both, textGlow 3s ease-in-out 0.8s infinite;
+}
+.hero-copy p {
+    margin-bottom: 2rem;
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+.hero-video-card {
+    width: min(940px, 100%);
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 26px;
+    border: 1px solid rgba(0, 229, 255, 0.24);
+}
+#before-after .hero-video-card {
+    max-width: 920px;
+    margin: 1.5rem auto;
+}
+#before-after .hero-video {
+    max-height: 360px;
+}
+.hero-video-label {
+    padding: 1rem 1.1rem;
+    color: rgba(255,255,255,.86);
+    border-top: 1px solid rgba(0,229,255,.14);
+    background: rgba(2,6,17,.72);
+}
+.hero h1 {
+    max-width: 980px;
+    margin-inline: auto;
+    font-size: clamp(2.4rem, 5vw, 4.8rem);
+    line-height: 1.02;
+    letter-spacing: 0;
+    text-shadow: 0 0 34px rgba(0,229,255,.28), 0 18px 60px rgba(0,0,0,.65);
+}
+.hero p {
+    max-width: 820px;
+    margin-inline: auto;
+    color: var(--text-soft);
+    font-size: clamp(1rem, 2vw, 1.35rem);
+}
+.btn,
+.buy-btn {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(0, 229, 255, .32);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.04) inset, 0 16px 42px rgba(0,0,0,.34);
+}
+.btn::before,
+.buy-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,.22), transparent);
+    transform: translateX(120%);
+    transition: transform .65s var(--ease-premium);
+}
+.btn:hover::before,
+.buy-btn:hover::before { transform: translateX(-120%); }
+.btn:hover,
+.buy-btn:hover { transform: translate3d(0, -3px, 0); }
+.product-card,
+.explain-card,
+.visual-card,
+.ps4-card,
+.service-card {
+    background: linear-gradient(145deg, rgba(10,16,34,.84), rgba(4,7,18,.74));
+    border: 1px solid rgba(0, 229, 255, .18);
+    box-shadow: 0 20px 70px rgba(0,0,0,.42), 0 0 38px rgba(0,229,255,.06);
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+.product-card::after,
+.explain-card::after,
+.visual-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at var(--mx, 50%) var(--my, 12%), rgba(0,229,255,.22), transparent 32%);
+    opacity: 0;
+    transition: opacity .25s var(--ease-premium);
+}
+.product-card:hover,
+.explain-card:hover,
+.visual-card:hover {
+    border-color: rgba(0, 229, 255, .48);
+    box-shadow: 0 30px 90px rgba(0,0,0,.52), 0 0 54px rgba(0,229,255,.14);
+}
+.product-card:hover::after,
+.explain-card:hover::after,
+.visual-card:hover::after { opacity: 1; }
+.product-img img,
+.explain-card img,
+.visual-card img { transform: translateZ(0); }
+.hero-video-card {
+    background: linear-gradient(145deg, rgba(7,12,28,.74), rgba(2,6,17,.92));
+    border: 1px solid rgba(0,229,255,.28);
+    box-shadow: 0 28px 90px rgba(0,0,0,.55), 0 0 56px rgba(0,229,255,.12);
+    backdrop-filter: blur(16px);
+}
+.floating-whatsapp {
+    display: none !important;
+}
+.floating-whatsapp:hover { display: none !important; }
+.cart-sidebar.open { box-shadow: -28px 0 80px rgba(0,0,0,.62), 0 0 44px rgba(0,229,255,.1); }
+
+/* Extracted utility styles from former inline HTML */
+.urgent-badge.ps4-badge { background: #003791; }
+.urgent-badge.remote-badge { background: #3b82f6; }
+.contact-cta-actions { text-align: center; margin-top: 2rem; }
+.payhip-wrap { margin-top: .8rem; }
+.footer-grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+.footer-brand { color: #fff; }
+.footer-link { color: #aaa; text-decoration: none; }
+.footer-link:hover { color: var(--neon-cyan); }
+.footer-link-block { display: block; }
+.footer-divider { margin: 2rem 0; border-color: #1a1a1a; }
+.footer-copy { text-align: center; }
+.cart-close { font-size: 2rem; cursor: pointer; line-height: 1; }
+.cart-checkout { width: 100%; margin-top: 1rem; }
+.feature-check-icon { color: #10b981; }
+.cart-remove-btn { background: #ef4444; border: 0; border-radius: 50%; width: 28px; height: 28px; color: #fff; cursor: pointer; }
+/* Product visibility fix: show the full catalog clearly on desktop. */
+.hero-video-card {
+    width: min(920px, 100%);
+    margin: clamp(1.5rem, 3vw, 2.4rem) auto 0;
+    overflow: hidden;
+    border-radius: 18px;
+}
+.hero-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 360px;
+    object-fit: cover;
+    background: #020611;
+}
+.hero-video-label {
+    padding: .85rem 1rem;
+    color: rgba(255,255,255,.84);
+    border-top: 1px solid rgba(0,229,255,.18);
+    background: rgba(2,6,17,.72);
+}
+@media (min-width: 1180px) {
+    .products-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 1.15rem;
+        align-items: stretch;
+    }
+    .product-img { height: 168px; }
+    .product-info { padding: 1.05rem; }
+    .product-info h3 { font-size: clamp(1rem, 1.2vw, 1.2rem); line-height: 1.25; }
+    .product-desc { font-size: .9rem; min-height: 2.6em; }
+    .features-list { gap: .35rem; margin: .75rem 0; }
+    .features-list li { font-size: .84rem; }
+    .product-meta { margin-top: .75rem; }
+    .price { font-size: clamp(1.25rem, 1.8vw, 1.65rem); }
+    .period { font-size: .72rem; padding: .25rem .55rem; }
+    .buy-btn { min-height: 42px; padding: .65rem .8rem; font-size: .84rem; }
+}
+@media (min-width: 900px) and (max-width: 1179px) {
+    .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 899px) {
+    .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+    .products-grid { grid-template-columns: 1fr; }
+}
+/* Full-site local video background restore */
+.animated-background {
+    background: #020611;
+    opacity: 1;
+}
+.bg-video {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: .92;
+    filter: saturate(1.18) contrast(1.08) brightness(.88);
+    mix-blend-mode: normal;
+}
+.bg-video video,
+#bgVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.overlay {
+    background:
+        linear-gradient(180deg, rgba(0,0,0,.22), rgba(0,0,0,.38)),
+        radial-gradient(circle at 50% 18%, rgba(0,212,255,.12), transparent 38%);
+}
+
+/* ===== Header Topbar (lang + cart above navbar) ===== */
+.header-topbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.35rem 0 0.35rem;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+    margin-bottom: 0.4rem;
+}
+.header-topbar .lang-switch {
+    font-size: 0.88rem;
+    padding: 0.35rem 0.9rem;
+}
+.header-topbar .cart-btn {
+    font-size: 0.88rem;
+    padding: 0.35rem 0.9rem;
+}
+
+/* Hide the original navbar lang/cart since topbar replaces them */
+.navbar-lang-hidden,
+.navbar-cart-hidden {
+    display: none !important;
+}
+
+/* ===== Logo Icon – Glow Pulse Animation ===== */
+@keyframes logoPulseGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 6px #3b82f6) drop-shadow(0 0 12px rgba(0, 212, 255, 0.5));
+        transform: scale(1);
+    }
+    50% {
+        filter: drop-shadow(0 0 14px #00d4ff) drop-shadow(0 0 28px rgba(0, 212, 255, 0.85)) drop-shadow(0 0 42px rgba(59, 130, 246, 0.6));
+        transform: scale(1.07);
+    }
+}
+.logo-icon {
+    animation: logoPulseGlow 2.8s ease-in-out infinite !important;
+}
+
+/* ===== Floating WhatsApp – Attention Shake Animation ===== */
+@keyframes whatsappAttention {
+    0%, 60%, 100% { transform: rotate(0deg) scale(1); }
+    10% { transform: rotate(-12deg) scale(1.08); }
+    20% { transform: rotate(12deg) scale(1.08); }
+    30% { transform: rotate(-10deg) scale(1.05); }
+    40% { transform: rotate(10deg) scale(1.05); }
+    50% { transform: rotate(-6deg) scale(1.02); }
+}
+.floating-whatsapp {
+    display: none !important;
+}
+.floating-whatsapp:hover {
+    display: none !important;
+}
+
+/* ===== Contact Section WhatsApp link animation ===== */
+.contact-card a[href*="wa.me"],
+.contact-card a[href*="whatsapp"] {
+    display: inline-block;
+    animation: whatsappAttention 3.5s ease-in-out infinite;
+}
+.contact-card a[href*="wa.me"]:hover,
+.contact-card a[href*="whatsapp"]:hover {
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo-icon,
+    .floating-whatsapp,
+    .contact-card a[href*="wa.me"] {
+        animation: none !important;
+    }
+}
+/* AI Chatbot Widget */
+.chatbot-widget {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    width: 350px;
+    height: 500px;
+    background: rgba(15, 23, 42, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+    display: none;
+    flex-direction: column;
+    z-index: 1100;
+    font-family: 'Cairo', sans-serif;
+}
+
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+    border-radius: 16px 16px 0 0;
+}
+
+.chatbot-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+    color: white;
+}
+
+.chatbot-info h4 {
+    margin: 0;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.chatbot-status {
+    color: #10b981;
+    font-size: 0.8rem;
+}
+
+.chatbot-close {
+    margin-right: auto;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.25rem;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.chatbot-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.chatbot-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.message {
+    display: flex;
+    gap: 0.75rem;
+    max-width: 80%;
+}
+
+.bot-message {
+    align-self: flex-start;
+}
+
+.user-message {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.message-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.bot-message .message-avatar {
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+    color: white;
+}
+
+.user-message .message-avatar {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+}
+
+.message-content {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-message .message-content {
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+    color: white;
+}
+
+.message-content p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.message-time {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 0.25rem;
+    display: block;
+}
+
+.chatbot-input {
+    display: flex;
+    padding: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 0.5rem;
+}
+
+.chatbot-input input {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-family: 'Cairo', sans-serif;
+}
+
+.chatbot-input input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.chatbot-input button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #1e40af);
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.chatbot-input button:hover {
+    transform: scale(1.1);
+}
+
+.chatbot-quick-replies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0 1rem 1rem;
+}
+
+.chatbot-quick-replies button {
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.chatbot-quick-replies button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.chatbot-toggle {
+    display: none !important;
+}
+
+.chatbot-toggle:hover {
+    display: none !important;
+}
+
+.chatbot-notification {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ef4444;
+    color: white;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .chatbot-widget {
+        width: calc(100vw - 40px);
+        height: 400px;
+        right: 20px;
+        bottom: 80px;
+    }
+    .chatbot-toggle {
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* ===== Header Topbar – WhatsApp & AI Buttons ===== */
+@keyframes topbarPulseGreen {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55), 0 4px 16px rgba(37, 211, 102, 0.35); }
+    50%       { box-shadow: 0 0 0 7px rgba(37, 211, 102, 0),   0 6px 22px rgba(37, 211, 102, 0.55); }
+}
+@keyframes topbarGlowAI {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.5), 0 4px 16px rgba(99, 102, 241, 0.35); }
+    50%       { box-shadow: 0 0 0 7px rgba(139, 92, 246, 0),  0 6px 22px rgba(99, 102, 241, 0.55); }
+}
+
+.topbar-whatsapp-btn,
+.topbar-ai-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.42rem 1.05rem;
+    border-radius: 50px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    white-space: nowrap;
+}
+
+.topbar-whatsapp-btn {
+    background: linear-gradient(135deg, #128c4a, #25d366);
+    animation: topbarPulseGreen 2.8s ease-in-out infinite;
+}
+.topbar-whatsapp-btn i { font-size: 1.1rem; }
+.topbar-whatsapp-btn:hover {
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.55);
+    animation: none;
+    color: #fff;
+}
+
+.topbar-ai-btn {
+    background: linear-gradient(135deg, #6366f1, #7c3aed);
+    animation: topbarGlowAI 2.8s ease-in-out infinite;
+}
+.topbar-ai-btn i { font-size: 1.05rem; }
+.topbar-ai-btn:hover {
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.6);
+    animation: none;
+}
+
+@media (max-width: 480px) {
+    .topbar-whatsapp-btn span,
+    .topbar-ai-btn span { display: none; }
+    .topbar-whatsapp-btn,
+    .topbar-ai-btn {
+        padding: 0.42rem 0.7rem;
+        font-size: 1rem;
+    }
+}
+
+/* ===== USD price badge ===== */
+.price-usd {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 999px;
+    padding: 0.1rem 0.55rem;
+    margin-right: 0.4rem;
+    vertical-align: middle;
+    letter-spacing: 0.02em;
+}
+
+/* ===== First-10 subscribers offer ribbon on pricing cards ===== */
+.pricing-card { position: relative; overflow: hidden; }
+
+.first10-badge {
+    position: absolute;
+    top: 0.85rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #f59e0b, #ef4444);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 0.28rem 1rem;
+    border-radius: 999px;
+    white-space: nowrap;
+    letter-spacing: 0.03em;
+    box-shadow: 0 4px 14px rgba(239,68,68,0.45);
+    animation: first10Pulse 2s ease-in-out infinite;
+    z-index: 3;
+}
+
+.pricing-card.has-offer { padding-top: 3.4rem; }
+.pricing-card.has-offer h3 { margin-top: 0; }
+
+.offer-original-price {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    text-decoration: line-through;
+    display: block;
+    margin-bottom: -0.4rem;
+}
+
+.offer-discount-tag {
+    display: inline-block;
+    background: rgba(239,68,68,0.15);
+    color: #f87171;
+    border: 1px solid rgba(239,68,68,0.3);
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.15rem 0.6rem;
+    margin-top: 0.4rem;
+}
+
+@keyframes first10Pulse {
+    0%, 100% { box-shadow: 0 4px 14px rgba(239,68,68,0.45); transform: translateX(-50%) scale(1); }
+    50%       { box-shadow: 0 4px 22px rgba(239,68,68,0.72); transform: translateX(-50%) scale(1.04); }
+}
+
+/* ===== Search Bar Styling ===== */
+.search-container {
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    position: relative;
+    padding: 0 1rem;
+}
+.search-input {
+    width: 100%;
+    padding: 1rem 1.8rem;
+    border-radius: 999px;
+    border: 1px solid var(--border-glow, rgba(0, 229, 255, 0.28));
+    background: var(--surface-glass, rgba(7, 12, 28, 0.72));
+    color: #fff;
+    font-size: 1.05rem;
+    outline: none;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    font-family: inherit;
+}
+.search-input:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 10px 30px rgba(0,212,255,0.2);
+}
+
+/* ===== Scroll To Top Button ===== */
+.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00d4ff, #3b82f6);
+    color: #fff;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 132, 255, 0.4);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.scroll-top-btn.show {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+.scroll-top-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 132, 255, 0.6);
+}
+
+/* ===== Unified Glassmorphic Theme (Video Background) ===== */
+body {
+    background: transparent !important;
+    color: #ffffff;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Subtle dark tint for readability */
+    z-index: -1;
+}
+
+/* Make all cards glassmorphic */
+.product-card, 
+.service-card, 
+.step-card, 
+.pricing-card, 
+.contact-card,
+.hero-copy {
+    background: rgba(255, 255, 255, 0.07) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    color: #ffffff !important;
+}
+
+.header {
+    background: rgba(0, 0, 0, 0.2) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.section.bg-light {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* Fix text colors for readability on video */
+h1, h2, h3, h4, p, li, b {
+    color: #ffffff !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-links a, .logo h1 {
+    color: #ffffff !important;
+}
+
+/* Scroll To Top and other UI elements */
+.scroll-top-btn {
+    background: rgba(0, 212, 255, 0.6);
+    backdrop-filter: blur(5px);
+}
+
+/* Reset Light Mode Overrides to match this glass theme */
+body.light-mode {
+    background: transparent !important;
+}
+body.light-mode .overlay {
+    background: rgba(255, 255, 255, 0.1); /* Very subtle light tint for 'light mode' */
+}
+body.light-mode .product-card,
+body.light-mode .service-card,
+body.light-mode .step-card,
+body.light-mode .pricing-card,
+body.light-mode .contact-card,
+body.light-mode .hero-copy {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+}
+
+
+/* ===== Stats and Features Styling ===== */
+.stats-section { padding: 3rem 0; background: rgba(59, 130, 246, 0.05); border-block: 1px solid rgba(59, 130, 246, 0.1); margin-bottom: 4rem; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center; }
+.stat-item .stat-icon { font-size: 2.5rem; color: #3b82f6; margin-bottom: 0.5rem; }
+.stat-item .stat-number { font-size: 2.2rem; font-weight: 800; color: #fff; line-height: 1; margin-bottom: 0.2rem; }
+.stat-item .stat-label { font-size: 0.95rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.feature-box { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); padding: 2rem; border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.1); text-align: center; transition: 0.3s; }
+.feature-box:hover { transform: translateY(-10px); border-color: #3b82f6; background: rgba(255, 255, 255, 0.08); }
+.feature-box h3 { margin: 1rem 0; font-size: 1.25rem; }
+.feature-box p { color: #94a3b8; font-size: 0.9rem; line-height: 1.6; }
+
+
+
+/* ===== animations.css ===== */
+/* Motion system and lightweight animation helpers */
+@keyframes cinematicDrift {
+            0% { transform: scale(1.06) translate3d(-1.5%, -1%, 0); }
+            100% { transform: scale(1.12) translate3d(2%, 1%, 0); }
+        }
+
+@keyframes auroraShift {
+            0% { transform: translate3d(-2%, -1%, 0) scale(1); }
+            100% { transform: translate3d(3%, 2%, 0) scale(1.06); }
+        }
+
+@keyframes gridCruise {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 0 72px, 72px 0; }
+        }
+
+@keyframes slowRotate { to { transform: rotate(360deg); } }
+        @keyframes beamSweep {
+            0%, 100% { opacity: 0.12; transform: translate3d(-8%, 0, 0) rotate(-18deg); }
+            50% { opacity: 0.58; transform: translate3d(8%, -12px, 0) rotate(-18deg); }
+        }
+
+@keyframes gentleFloat { 0%,100%{ transform: translateY(0);} 50%{ transform: translateY(-5px);} }
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes textGlow {
+    0%, 100% { text-shadow: 0 0 34px rgba(0,229,255,.28), 0 18px 60px rgba(0,0,0,.65); }
+    50% { text-shadow: 0 0 48px rgba(0,229,255,.42), 0 20px 80px rgba(0,100,255,.35); }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+        .logo h1 { font-size: 1.8rem; font-weight: 800; background: linear-gradient(135deg, #fff, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .logo p { font-size: 0.7rem; color: #aaa; }
+        .nav-links { display: flex; gap: 1rem; list-style: none; flex-wrap: wrap; }
+        .nav-links a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; display: flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; }
+        .nav-links a:hover { color: #3b82f6; transform: translateY(-2px); }
+        .menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; color: white; }
+        .lang-switch {
+            background: #2c2c2c;
+            padding: 0.4rem 1.2rem;
+            border-radius: 2rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid #3a3a3a;
+        }
+
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition: opacity .75s var(--ease-premium), transform .75s var(--ease-premium);
+    will-change: opacity, transform;
+}
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+}
+body.is-loading .hero > .container {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+}
+body.is-ready .hero > .container {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    transition: opacity .8s var(--ease-premium), transform .8s var(--ease-premium);
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .001ms !important;
+    }
+}
+/* Hard fallback: content must stay visible even when external animation libraries are unavailable. */
+[data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+}
+
+/* ===== responsive.css ===== */
+/* Responsive refinements for premium mobile gaming experience */
+@media (max-width: 1024px) {
+    .container { width: min(100% - 28px, 960px); }
+    .hero { min-height: auto; padding-top: 3rem; }
+    .nav-links { backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+}
+@media (max-width: 768px) {
+    body { line-height: 1.6; }
+    #bg-video { opacity: .62; }
+    .header { padding: 0.5rem 0; }
+    .header-topbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding-bottom: 0.5rem;
+        gap: 0.6rem;
+    }
+    .header-topbar .topbar-whatsapp-btn,
+    .header-topbar .topbar-ai-btn,
+    .header-topbar .lang-switch,
+    .header-topbar .cart-btn {
+        flex: 1 1 46%;
+        min-width: 130px;
+    }
+    .top-icons { gap: 0.4rem; }
+    .top-icons a { font-size: 0.8rem; }
+    .logo h1 { font-size: 1rem; }
+    .logo p { font-size: 0.7rem; }
+    .navbar { flex-wrap: wrap; }
+    .menu-toggle { display: flex; z-index: 1005; }
+    .nav-links { 
+        position: fixed; 
+        left: 0; 
+        right: 0; 
+        top: calc(100% + 0.4rem); 
+        max-height: 0; 
+        overflow: hidden; 
+        transition: max-height 0.3s ease, opacity 0.25s ease;
+        background: rgba(2, 8, 23, 0.98);
+        flex-direction: column;
+        width: 100%;
+        border-radius: 0;
+        padding: 0;
+        gap: 0;
+        z-index: 999;
+        opacity: 0;
+    }
+    .nav-links.active { max-height: 85vh; overflow-y: auto; opacity: 1; }
+    .nav-dropdown.open > .nav-dropdown-toggle { color: #60a5fa; }
+    .nav-links li { width: 100%; }
+    .nav-links a { 
+        width: 100%; 
+        padding: 1rem; 
+        border-radius: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .nav-dropdown-menu {
+        padding-left: 0.5rem;
+    }
+    .nav-dropdown-menu li a { padding-left: 1.2rem; }
+    .hero {
+        padding-top: 2rem;
+        padding-bottom: 1.5rem;
+        min-height: auto;
+    }
+    .hero-panel { flex-direction: column; }
+    .hero-copy {
+        max-width: 100%;
+        margin-bottom: 1.5rem;
+        padding: 1.4rem 1rem 1.2rem;
+    }
+    .hero-video-card {
+        width: 100%;
+        max-width: 100%;
+        max-height: 280px;
+    }
+    .hero-video {
+        max-height: 280px;
+    }
+    .hero h1 { font-size: clamp(1.8rem, 8vw, 2.8rem); }
+    .hero p { font-size: 0.9rem; margin-bottom: 1rem; }
+    .btn-group { gap: 0.6rem; flex-direction: column; align-items: stretch; }
+    .btn { width: 100%; min-height: 44px; padding: 0.8rem 1rem; font-size: 0.95rem; }
+    .btn-primary, .btn-outline { width: 100%; }
+    .products-grid,
+    .service-explain-grid,
+    .visual-gallery { gap: 0.8rem; grid-template-columns: 1fr; }
+    .product-card,
+    .explain-card,
+    .visual-card { border-radius: 12px; }
+    .product-card:hover,
+    .explain-card:hover,
+    .visual-card:hover { transform: translate3d(0, -2px, 0) !important; }
+    .hero-video-card { margin-top: 0; }
+    .floating-whatsapp { width: 48px; height: 48px; font-size: 1.3rem; bottom: 20px; right: 20px; }
+    .section { padding-block: 2.5rem; }
+    .section-title { font-size: clamp(1.5rem, 8vw, 2rem); margin-bottom: 0.8rem; }
+    .section-desc { font-size: 0.9rem; margin-bottom: 2rem; }
+    .cart-sidebar { width: min(100vw - 20px, 340px); }
+    .lang-switch-top,
+    .cart-btn-top { font-size: 0.8rem; }
+    .top-actions { gap: 0.6rem; }
+    .nav-dropdown-menu {
+        width: 100%;
+        background: rgba(10, 10, 20, 0.96);
+    }
+    .nav-dropdown.open > .nav-dropdown-toggle {
+        background: rgba(59, 130, 246, 0.08);
+    }
+}
+
+@media (max-width: 480px) {
+    .container { width: min(100% - 16px, 100%); padding: 0 8px; }
+    .header-topbar { gap: 0.3rem; }
+    .top-icons { gap: 0.3rem; }
+    .top-icons a { font-size: 0.75rem; }
+    .logo { gap: 0.4rem; }
+    .logo h1 { font-size: 0.95rem; }
+    .logo p { font-size: 0.65rem; }
+    .logo-icon { width: 32px; height: 32px; }
+    .hero { 
+        padding-top: 1.5rem; 
+        padding-bottom: 1rem;
+        min-height: auto;
+    }
+    .hero-copy {
+        padding: 1.2rem 0.9rem 1rem;
+    }
+    .hero h1 { font-size: clamp(1.5rem, 7vw, 2.2rem); }
+    .hero p { font-size: 0.85rem; }
+    .hero::before { inset: 0.8rem 0.8rem; border-radius: 12px; }
+    .hero-video-card { max-height: 260px; }
+    .hero-video { max-height: 260px; }
+    .btn { min-height: 40px; padding: 0.6rem 0.8rem; font-size: 0.9rem; gap: 0.3rem; border-radius: 8px; }
+    .btn i { font-size: 0.85rem; }
+    .products-grid { gap: 0.5rem; }
+    .product-card { border-radius: 10px; padding: 0.8rem; }
+    .product-img { height: 150px; }
+    .section { padding-block: 1.8rem; }
+    .section-title { font-size: clamp(1.3rem, 6vw, 1.7rem); margin-bottom: 0.6rem; }
+    .section-desc { font-size: 0.85rem; margin-bottom: 1.5rem; }
+    .faq-item { margin-bottom: 0.8rem; }
+    .faq-question { padding: 0.8rem; font-size: 0.9rem; }
+    .faq-answer { padding: 0.8rem; font-size: 0.85rem; }
+    .cart-sidebar { width: calc(100vw - 16px); max-width: 100%; left: -100%; }
+    .cart-item { gap: 0.5rem; padding: 0.6rem; }
+    .cart-item-img { width: 40px; height: 40px; }
+    .contact-form input,
+    .contact-form textarea { padding: 0.6rem; font-size: 1rem; }
+    .lang-switch-top,
+    .cart-btn-top { font-size: 0.75rem; gap: 0.2rem; }
+    .nav-links { padding-bottom: 1rem; }
+    .nav-dropdown-menu { padding-left: 1rem; }
+}
+@media (max-width: 360px) {
+    .container { width: 100%; padding: 0 6px; }
+    .logo h1 { font-size: 0.9rem; }
+    .hero h1 { font-size: clamp(1.3rem, 5vw, 1.8rem); }
+    .btn { min-height: 38px; font-size: 0.85rem; }
+    .section-title { font-size: clamp(1.1rem, 5vw, 1.5rem); }
+}
+</style>
+</head>
+<body dir="rtl">
+
+<div class="animated-background" aria-hidden="true">
+        <div class="bg-video">
+        <video autoplay muted loop playsinline preload="metadata" id="bgVideo" aria-hidden="true">
+            <source src="assets/video/hero-bg.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="bg-grid"></div>
+    <div class="bg-rings"></div>
+    <span class="bg-beam beam-one"></span>
+    <span class="bg-beam beam-two"></span>
+</div>
+<div class="overlay"></div>
+
+<div class="header">
+    <div class="container">
+        <div class="header-topbar">
+            <a class="topbar-whatsapp-btn" href="https://wa.me/201000291852" target="_blank" rel="noopener" aria-label="واتساب">
+                <i class="fab fa-whatsapp"></i>
+                <span>واتساب</span>
+            </a>
+            <button class="topbar-ai-btn" onclick="toggleChatbot()" aria-label="المساعد الذكي">
+                <i class="fas fa-robot"></i>
+                <span>المساعد الذكي</span>
+            </button>
+            <button class="lang-switch" id="themeToggleTop" aria-label="تبديل المظهر" title="تغيير المظهر">
+                <i class="fas fa-sun"></i>
+            </button>
+            <div class="lang-switch lang-switch-top" id="langSwitchTop"><i class="fas fa-globe"></i> <span id="langTextTop">English</span></div>
+            <div class="cart-btn cart-btn-top" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i> السلة (<span id="cartCountTop">0</span>)</div>
+        </div>
+
+        <div class="navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#60a5fa" />
+                                <stop offset="100%" stop-color="#3b82f6" />
+                            </linearGradient>
+                            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur in="SourceAlpha" stdDeviation="3" />
+                                <feMerge>
+                                    <feMergeNode in="offsetblur" />
+                                    <feMergeNode in="SourceGraphic" />
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <path d="M50 10 L85 25 L85 50 C85 70 70 85 50 92 C30 85 15 70 15 50 L15 25 L50 10Z" fill="url(#shieldGrad)" stroke="#93c5fd" stroke-width="1.5" filter="url(#glow)" opacity="0.95"/>
+                        <path d="M50 16 L78 28 L78 50 C78 67 65 80 50 86 C35 80 22 67 22 50 L22 28 L50 16Z" fill="none" stroke="white" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+                        <path d="M50 38 C42 38 36 44 36 52 L36 58 L64 58 L64 52 C64 44 58 38 50 38Z" fill="#1e293b" />
+                        <path d="M50 35 C44 35 38 39 38 45 C38 46 39 47 40 47 C41 47 42 46 43 45 C43 43 46 41 50 41 C54 41 57 43 57 45 C58 46 59 47 60 47 C61 47 62 46 62 45 C62 39 56 35 50 35Z" fill="white" opacity="0.9"/>
+                        <circle cx="44" cy="48" r="2.5" fill="#00ffff" filter="url(#glow)"/>
+                        <circle cx="56" cy="48" r="2.5" fill="#00ffff" filter="url(#glow)"/>
+                        <path d="M38 44 C38 38 42 34 50 34 C58 34 62 38 62 44" stroke="white" stroke-width="1.2" fill="none" opacity="0.5"/>
+                        <circle cx="50" cy="75" r="4" fill="white" opacity="0.4"/>
+                    </svg>
+                </div>
+                <div><h1>SokarManagement</h1><p>تراخيص دائمة – أنظمة متطورة</p></div>
+            </div>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#products"><i class="fas fa-shop"></i> المتجر</a></li>
+                <li class="nav-dropdown">
+                    <a href="#diskless-service" class="nav-dropdown-toggle"><i class="fas fa-server"></i> أنظمة ديسكليس <i class="fas fa-chevron-down" style="font-size:10px;margin-right:4px;"></i></a>
+                    <ul class="nav-dropdown-menu">
+                        <li><a href="#diskless-service"><i class="fas fa-server"></i> SOKAR DISKLESS PRO</a></li>
+                        <li><a href="#diskless-full-half"><i class="fas fa-hdd"></i> كامل / نصفي</a></li>
+                        <li><a href="#traffic-system"><i class="fas fa-network-wired"></i> نظام الحركة</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#games-pack" class="nav-dropdown-toggle"><i class="fas fa-gamepad"></i> الألعاب <i class="fas fa-chevron-down" style="font-size:10px;margin-right:4px;"></i></a>
+                    <ul class="nav-dropdown-menu">
+                        <li><a href="#games-pack"><i class="fas fa-gamepad"></i> حزم الألعاب</a></li>
+                        <li><a href="#game-menu"><i class="fas fa-list"></i> قائمة الألعاب</a></li>
+                        <li><a href="#ps4-service"><i class="fab fa-playstation"></i> PS4 – تعديل وألعاب</a></li>
+                        <li><a href="#ps4-ps3"><i class="fab fa-playstation"></i> PS4 / PS3 خدمات</a></li>
+                    </ul>
+                </li>
+                <li class="nav-dropdown">
+                    <a href="#cafe-management" class="nav-dropdown-toggle"><i class="fas fa-store"></i> إدارة الكافيه <i class="fas fa-chevron-down" style="font-size:10px;margin-right:4px;"></i></a>
+                    <ul class="nav-dropdown-menu">
+                        <li><a href="#cafe-management"><i class="fas fa-store"></i> Smartlaunch / Gizmo</a></li>
+                        <li><a href="#gizmo-crack"><i class="fas fa-unlock"></i> جيزمو كراك</a></li>
+                        <li><a href="#remote-service"><i class="fas fa-desktop"></i> ريموت ديسكتوب</a></li>
+                        <li><a href="#printer-service"><i class="fas fa-print"></i> مشاركة الطابعة</a></li>
+                        <li><a href="#cyber-cafe-creation"><i class="fas fa-building"></i> إنشاء كافيه من الصفر</a></li>
+                        <li><a href="#computer-services"><i class="fas fa-desktop"></i> خدمات الحواسيب</a></li>
+                    </ul>
+                </li>
+                <li><a href="#service-explain"><i class="fas fa-circle-info"></i> الشرح</a></li>
+                <li><a href="#visual-gallery"><i class="fas fa-images"></i> الصور</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+            </ul>
+            <div class="lang-switch navbar-lang-hidden" id="langSwitch"><i class="fas fa-globe"></i> <span id="langText">English</span></div>
+            <div class="cart-btn navbar-cart-hidden" id="cartButton" onclick="toggleCart()"><i class="fas fa-shopping-cart"></i> <span id="cartLabel">السلة</span> (<span id="cartCount">0</span>)</div>
+        </div>
+    </div>
+</div>
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-panel">
+            <div class="hero-copy">
+                <h1 data-aos="fade-up">SokarManagement<br>حلول التشغيل وإدارة مراكز الألعاب</h1>
+                <p data-aos="fade-up" data-aos-delay="100">CCBoot · CCDISK · Smartlaunch · Gizmo – تراخيص دائمة وأسعار تنافسية</p>
+                <div class="btn-group" data-aos="fade-up" data-aos-delay="200">
+                    <a href="#products" class="btn btn-primary"><i class="fas fa-rocket"></i> تسوق الآن</a>
+                    <a href="#diskless-service" class="btn btn-outline"><i class="fas fa-headset"></i> خدماتنا</a>
+                </div>
+            </div>
+            <div class="hero-video-card" data-aos="fade-up" data-aos-delay="300">
+            <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+                <source src="assets/video/hero-bg.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="hero-video-label">شاهد العرض الترويجي الخاص بموقع SokarManagement</div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<section class="section bg-light" id="before-after">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">قبل وبعد استخدام منتجاتنا</h2>
+        <p class="section-desc" data-aos="fade-up" data-aos-delay="100">الفرق بين بيئة الألعاب التقليدية وبين نظام إدارة الألعاب الذكي والمستقر.</p>
+        <div class="hero-video-card" data-aos="fade-up" data-aos-delay="200" style="max-width:920px; width:100%; margin:1.5rem auto;">
+            <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+                <source src="assets/video/done.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <div class="hero-video-label">قبل وبعد استخدام منتجاتنا</div>
+        </div>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap:1.5rem;">
+            <div class="hero-video-card" data-aos="fade-up" data-aos-delay="200" style="padding:1.6rem; background: rgba(15,23,42,0.88); border:1px solid rgba(96,165,250,0.16); border-radius:1.25rem;">
+                <h3 style="margin-bottom:0.8rem; color:#60a5fa;">قبل</h3>
+                <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.7rem; color:#d1d5db;">
+                    <li>✔ أجهزة بطيئة وتجهيزات غير منظّمة</li>
+                    <li>✔ تشغيل ألعاب معوقات وتأخيرات</li>
+                    <li>✔ دعم فني غير متواصل</li>
+                    <li>✔ إدارة مراكز الألعاب بدون حلول متخصصة</li>
+                </ul>
+            </div>
+            <div class="hero-video-card" data-aos="fade-up" data-aos-delay="300" style="padding:1.6rem; background: rgba(15,23,42,0.88); border:1px solid rgba(52,211,153,0.18); border-radius:1.25rem;">
+                <h3 style="margin-bottom:0.8rem; color:#22c55e;">بعد</h3>
+                <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.7rem; color:#d1d5db;">
+                    <li>✔ نظام تشغيل بدون أقراص صلبة مستقر وسريع</li>
+                    <li>✔ تجربة ألعاب سلسة مع تحكم كامل</li>
+                    <li>✔ دعم فني مستمر وتحديثات دائمة</li>
+                    <li>✔ إدارة متكاملة لمراكز الألعاب بأسعار منافسة</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Grid -->
+<section class="section" id="products">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🔥 منتجاتنا – ترخيص دائم</h2>
+        <p class="section-desc" data-aos="fade-up">أحدث إصدارات أنظمة التشغيل بدون قرص صلب وإدارة المراكز</p>
+        <p class="section-desc" data-aos="fade-up" style="color: #60a5fa; font-weight: 500;">سنه دعم فني لجميع منتجاتنا</p>
+        <div class="search-container" data-aos="fade-up">
+            <input type="text" id="productSearch" placeholder="بحث عن ألعاب أو أنظمة تشغيل..." class="search-input">
+        </div>
+                <div class="products-grid" id="productsGrid">
+            <article class="product-card" data-aos="fade-up">
+                <div class="product-img"><img loading="lazy" decoding="async" src="assets/programs/ccboot.png" alt="CCBoot UEFI Secure Boot" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+                <div class="product-badge">🔥 الأحدث</div>
+                <div class="product-info">
+                    <h3>CCBoot UEFI Secure Boot</h3>
+                    <p class="product-desc">نظام التشغيل بدون قرص صلب يدعم UEFI</p>
+                    <ul class="features-list"><li><i class="fas fa-check-circle feature-check-icon"></i> دعم UEFI</li><li><i class="fas fa-check-circle feature-check-icon"></i> إقلاع سريع</li></ul>
+                    <div class="product-meta"><div class="price-note">السعر عبر المساعد الذكي</div><span class="period">ترخيص دائم</span></div>
+                    <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+                </div>
+            </article>
+            <article class="product-card" data-aos="fade-up">
+                <div class="product-img"><img loading="lazy" decoding="async" src="assets/programs/ccdisk.png" alt="CCDISK 2022 STABLE" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+                <div class="product-badge">⚡ مستقر</div>
+                <div class="product-info">
+                    <h3>CCDISK 2022 STABLE</h3>
+                    <p class="product-desc">إدارة القرص السحابي للشبكات</p>
+                    <ul class="features-list"><li><i class="fas fa-check-circle feature-check-icon"></i> ذاكرة تخزين مؤقت</li><li><i class="fas fa-check-circle feature-check-icon"></i> دعم آلاف الأجهزة</li></ul>
+                    <div class="product-meta"><div class="price-note">السعر عبر المساعد الذكي</div><span class="period">ترخيص دائم</span></div>
+                    <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+                </div>
+            </article>
+            <article class="product-card" data-aos="fade-up">
+                <div class="product-img"><img loading="lazy" decoding="async" src="assets/programs/smartlaunch.png" alt="Smartlaunch 4.8.939" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+                <div class="product-badge">🏆 احترافي</div>
+                <div class="product-info">
+                    <h3>Smartlaunch 4.8.939</h3>
+                    <p class="product-desc">نظام إدارة مراكز الألعاب والإنترنت كافيه</p>
+                    <ul class="features-list"><li><i class="fas fa-check-circle feature-check-icon"></i> واجهة جذابة</li><li><i class="fas fa-check-circle feature-check-icon"></i> تقارير شاملة</li></ul>
+                    <div class="product-meta"><div class="price-note">السعر عبر المساعد الذكي</div><span class="period">ترخيص دائم</span></div>
+                    <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+                </div>
+            </article>
+            <article class="product-card" data-aos="fade-up">
+                <div class="product-img"><img loading="lazy" decoding="async" src="assets/programs/gizmo.png" alt="Gizmo Powered" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+                <div class="product-badge">💎 مميز</div>
+                <div class="product-info">
+                    <h3>Gizmo Powered</h3>
+                    <p class="product-desc">نظام متكامل لإدارة الإنترنت كافيه</p>
+                    <ul class="features-list"><li><i class="fas fa-check-circle feature-check-icon"></i> نظام حجوزات</li><li><i class="fas fa-check-circle feature-check-icon"></i> دعم 24/7</li></ul>
+                    <div class="product-meta"><div class="price-note">السعر عبر المساعد الذكي</div><span class="period">ترخيص دائم</span></div>
+                    <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+                </div>
+            </article>
+            <article class="product-card" data-aos="fade-up">
+                <div class="product-img"><img loading="lazy" decoding="async" src="assets/programs/pc-games.png" alt="PC Games Collection" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+                <div class="product-badge">🎮 ألعاب</div>
+                <div class="product-info">
+                    <h3>PC Games Collection</h3>
+                    <p class="product-desc">مجموعة ألعاب الكمبيوتر الأكثر شعبية</p>
+                    <ul class="features-list"><li><i class="fas fa-check-circle feature-check-icon"></i> ألعاب متنوعة</li><li><i class="fas fa-check-circle feature-check-icon"></i> تثبيت سريع</li></ul>
+                    <div class="product-meta"><div class="price-note">السعر عبر المساعد الذكي</div><span class="period">حسب الكمية</span></div>
+                    <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- Service Explanations -->
+<section class="section bg-light" id="service-explain">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">شرح الخدمات والحلول</h2>
+        <p class="section-desc" data-aos="fade-up">كل خدمة موضحة بصريًا وباختصار عربي/English عشان العميل يفهم القيمة بسرعة</p>
+        <div class="service-explain-grid" data-aos="fade-up">
+            <article class="explain-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/diskless-central-server.jpg" alt="Diskless central server" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="explain-content">
+                    <span>Diskless System</span>
+                    <h3>تشغيل الأجهزة بدون هارد</h3>
+                    <p>السيرفر المركزي يشغل أجهزة الإنترنت كافيه من الشبكة مباشرة، يقلل الأعطال، يسرع الصيانة، ويخلي تحديث الألعاب والبرامج من مكان واحد.</p>
+                </div>
+            </article>
+            <article class="explain-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/ccdisk-stable.jpg" alt="CCDISK stable diskless system" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="explain-content">
+                    <span>CCDISK 2022 Stable</span>
+                    <h3>إدارة التخزين والكاش</h3>
+                    <p>حل ثابت لإدارة الديسكات والكاش، مناسب للشبكات الكبيرة، ويقلل الضغط على الأجهزة مع أداء سريع وموثوق.</p>
+                </div>
+            </article>
+            <article class="explain-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-dashboard.jpg" alt="Smartlaunch dashboard" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="explain-content">
+                    <span>Smartlaunch / Gizmo</span>
+                    <h3>إدارة العملاء والجلسات</h3>
+                    <p>متابعة المستخدمين، الحسابات، الوقت، الإيرادات، والتقارير من لوحة تحكم واضحة مصممة للإنترنت كافيه والجيمينج سنتر.</p>
+                </div>
+            </article>
+            <article class="explain-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/internet-cafe-control-room.jpg" alt="Internet cafe control room" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="explain-content">
+                    <span>Remote + Printer</span>
+                    <h3>تحكم وطباعة داخلية</h3>
+                    <p>تحكم محلي في الأجهزة عبر LAN، تشغيل وإيقاف ومراقبة، مع مشاركة طابعة واحدة لكل الأجهزة لتقليل التكلفة وسهولة الإدارة.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- Visual Gallery -->
+<section class="section" id="visual-gallery">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">صور من الحلول</h2>
+        <p class="section-desc" data-aos="fade-up">لقطات مختارة تعرض تجربة الأنظمة والخدمات بأسلوب واضح يناسب مراكز الألعاب والإنترنت كافيه</p>
+        <div class="visual-gallery" data-aos="fade-up">
+            <article class="visual-card large">
+                <img loading="lazy" decoding="async" src="assets/gallery/diskless-performance.jpg" alt="Ultra fast diskless performance" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Ultra Fast Diskless Performance</h3><p>تصور سريع لفكرة تشغيل الأجهزة عبر السيرفر المركزي.</p></div>
+            </article>
+            <article class="visual-card large">
+                <img loading="lazy" decoding="async" src="assets/gallery/internet-cafe-control-room.jpg" alt="Internet cafe control room" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Internet Cafe Control Room</h3><p>واجهة حديثة توضح شكل إدارة الإنترنت كافيه.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-overview.jpg" alt="Smartlaunch overview" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Smartlaunch Overview</h3><p>عرض سريع للمميزات والتحكم والتقارير.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-cafe.jpg" alt="Smartlaunch cafe" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Gaming Center Management</h3><p>إدارة مراكز الألعاب والإنترنت كافيه.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-benefits.jpg" alt="Smartlaunch benefits" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Why Choose Smartlaunch?</h3><p>تحكم في الأجهزة، متابعة المستخدمين، وتقارير مفصلة.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-product.jpg" alt="Smartlaunch product" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Smartlaunch Product</h3><p>النسخة الاحترافية لإدارة الإنترنت كافيه.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/trusted-diskless.jpg" alt="Trusted diskless system" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Trusted Diskless Solution</h3><p>حل ديسكليس موثوق للشبكات الكبيرة.</p></div>
+            </article>
+            <article class="visual-card">
+                <img loading="lazy" decoding="async" src="assets/gallery/diskless-central-server.jpg" alt="Central server" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'">
+                <div class="visual-caption"><h3>Central Server</h3><p>السيرفر المركزي الذي يدير تشغيل كل الأجهزة.</p></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- PS4 Section -->
+<section class="section ps4-section" id="ps4-service">
+    <div class="container">
+        <div class="urgent-badge" data-aos="fade-up" style="background: #003791;">🎮 بلايستيشن 4</div>
+        <h2 class="section-title" data-aos="fade-up">🎮 PS4 – تعديل سوفت + تحميل ألعاب</h2>
+        <p class="section-desc" data-aos="fade-up">استمتع بأقوى ألعاب PlayStation 4 باللغة العربية وبأسعار مميزة</p>
+
+        <div class="service-media" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-cafe.jpg" alt="Gaming lounge service" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>PlayStation + Gaming Lounge</span>
+                <h3>خدمة مناسبة لمراكز الألعاب</h3>
+                <p>قسم PS4 معمول عشان صاحب المكان يضيف خدمات تعديل السوفت وتحميل الألعاب بجانب إدارة أجهزة الكمبيوتر، مع عرض واضح للأسعار والطلب عبر واتساب.</p>
+                <div class="service-media-list">
+                    <div>✓ تعديل سوفت آمن ومتابعة بعد الخدمة</div>
+                    <div>✓ تحميل ألعاب وتثبيت سريع</div>
+                    <div>✓ مناسب للإنترنت كافيه والجيمينج سنتر</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card ps4-card">
+                <div class="service-icon"><i class="fab fa-playstation"></i></div>
+                <div class="ps4-badge">🔓 تعديل سوفت</div>
+                <h3>تعديل سوفت PS4</h3>
+                <p>✓ يدعم Firmware 13 أو أقل<br>✓ تشغيل ألعاب بدون شراء<br>✓ أداء ثابت وآمن<br>✓ دعم فني بعد التعديل</p>
+                <div class="price-note">السعر متاح عبر المساعد الذكي</div>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+            </div>
+            <div class="service-card ps4-card">
+                <div class="service-icon"><i class="fas fa-gamepad"></i></div>
+                <div class="ps4-badge">🎮 تحميل ألعاب</div>
+                <h3>تحميل ألعاب PS4</h3>
+                <p>✓ جميع الألعاب متوفرة<br>✓ دعم اللغة العربية<br>✓ تثبيت سريع واحترافي<br>✓ أحدث الإصدارات</p>
+                <div class="price-note">السعر متاح عبر المساعد الذكي</div>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> اسأل المساعد الذكي</button>
+            </div>
+            <div class="service-card ps4-card">
+                <div class="service-icon"><i class="fas fa-trophy"></i></div>
+                <div class="ps4-badge">🚀 ليه تختارنا؟</div>
+                <h3>مميزات خدمتنا</h3>
+                <p>✓ سرعة في التنفيذ<br>✓ دعم فني بعد الخدمة<br>✓ خبرة في مجال الجيمينج<br>✓ أسعار منافسة</p>
+                <div class="price-big">احترافية</div>
+                <button class="buy-btn" onclick="scrollToContact()"><i class="fas fa-headset"></i> استفسار</button>
+            </div>
+        </div>
+        
+        <div class="benefits-grid" data-aos="fade-up">
+            <div class="benefit-card"><div class="benefit-icon">🎮</div><h3>أقوى الألعاب</h3><p>جميع العاب PS4 متوفرة أحدث الإصدارات</p></div>
+            <div class="benefit-card"><div class="benefit-icon">🔧</div><h3>تعديل احترافي</h3><p>فريق متخصص في تعديل السوفت وير</p></div>
+            <div class="benefit-card"><div class="benefit-icon">⚡</div><h3>تنفيذ سريع</h3><p>تسليم الخدمة في أسرع وقت</p></div>
+            <div class="benefit-card"><div class="benefit-icon">🛡️</div><h3>ضمان الجودة</h3><p>خدمة مضمونة ودعم فني متواصل</p></div>
+        </div>
+        
+        <div class="faq-grid" data-aos="fade-up">
+            <div class="faq-item"><div class="faq-question">ما هو السوفت المدعوم؟ <i class="fas fa-chevron-down"></i></div><div class="faq-answer">ندعم جميع إصدارات Firmware 13 أو أقل – لو عندك إصدار أعلى ممكن ننصحك بالحل المناسب.</div></div>
+            <div class="faq-item"><div class="faq-question">هل التعديل آمن؟ <i class="fas fa-chevron-down"></i></div><div class="faq-answer">نعم، التعديل آمن تماماً ولا يؤثر على أداء الجهاز – هنشرح لك كل التفاصيل بعد الخدمة.</div></div>
+            <div class="faq-item"><div class="faq-question">إزاي هاستلم الخدمة؟ <i class="fas fa-chevron-down"></i></div><div class="faq-answer">الخدمة عن بعد أو ممكن التواصل لتسليم الجهاز – نوفر لك المرونة المناسبة.</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Remote Desktop Service -->
+<section class="section bg-light" id="remote-service">
+    <div class="container">
+        <div class="urgent-badge" data-aos="fade-up" style="background: #3b82f6;">🎮 GameSync Remote Control</div>
+        <h2 class="section-title" data-aos="fade-up">🖥️ نظام ريموت ديسكتوب لوكال للإنترنت كافيه</h2>
+        <p class="section-desc" data-aos="fade-up">تحكّم في كل أجهزة الإنترنت كافيه بسهولة ومن مكان واحد بدون الحاجة للإنترنت</p>
+
+        <div class="service-media reverse" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/internet-cafe-control-room.jpg" alt="Remote control for internet cafe" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>LAN Remote Control</span>
+                <h3>تحكم في كل الأجهزة من نقطة واحدة</h3>
+                <p>صورة التحكم بتوضح تجربة الإدارة اليومية: مشاهدة الأجهزة، إرسال أوامر، إعادة تشغيل، وإغلاق الأجهزة من السيرفر المحلي بدون الاعتماد على الإنترنت الخارجي.</p>
+                <div class="service-media-list">
+                    <div>✓ تشغيل وإيقاف وإعادة تشغيل عبر الشبكة الداخلية</div>
+                    <div>✓ مراقبة فورية للجلسات والأجهزة</div>
+                    <div>✓ مناسب لإدارة الفروع والسناتر الكبيرة</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-globe"></i></div><h3>🌐 تحكم كامل عن بُعد</h3><p>التحكم في جميع الأجهزة من سيرفر واحد عبر الشبكة الداخلية – بدون إنترنت</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-power-off"></i></div><h3>⚡ تشغيل وإيقاف عن بُعد</h3><p>أعد تشغيل أو إيقاف أي جهاز في الإنترنت كافيه بنقرة واحدة من مكانك</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-eye"></i></div><h3>📺 مشاهدة فورية</h3><p>شاهد شاشة أي جهاز في الوقت الحقيقي – رقابة كاملة على العملاء</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-envelope"></i></div><h3>📨 إرسال أوامر ورسائل</h3><p>أرسل إشعارات أو أوامر لجميع الأجهزة دفعة واحدة</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-tachometer-alt"></i></div><h3>⚡ سرعة فائقة</h3><p>يعمل على الشبكة الداخلية (LAN) – بدون تأخير أو حاجة لإنترنت</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><h3>🔒 أمان عالي</h3><p>لا يوجد اتصال خارجي – كل التحكم داخل شبكتك الخاصة فقط</p></div>
+        </div>
+        
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Printer Sharing Service -->
+<section class="section" id="printer-service">
+    <div class="container">
+        <div class="urgent-badge" data-aos="fade-up">🖨️ GameSync Print Server</div>
+        <h2 class="section-title" data-aos="fade-up">🖨️ نظام مشاركة الطابعة للإنترنت كافيه</h2>
+        <p class="section-desc" data-aos="fade-up">اطبع من أي جهاز في الإنترنت كافيه بسهولة ومن غير تعقيد</p>
+
+        <div class="service-media" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-dashboard.jpg" alt="Printer server and dashboard" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Print Server</span>
+                <h3>طابعة واحدة لكل الأجهزة</h3>
+                <p>الخدمة بتخلي الطباعة مركزية وسهلة، بدل تركيب طابعة لكل جهاز. العميل يطبع من أي جهاز، والإدارة تفضل أبسط وأوفر.</p>
+                <div class="service-media-list">
+                    <div>✓ مشاركة طابعة واحدة على الشبكة</div>
+                    <div>✓ إعداد احترافي لمرة واحدة</div>
+                    <div>✓ دعم Word و PDF والمتصفحات</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-print"></i></div><h3>🖨️ طابعة واحدة لكل الأجهزة</h3><p>وفر فلوس الطابعات – طابعة واحدة تكفي كل الإنترنت كافيه</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-network-wired"></i></div><h3>⚡ طباعة سريعة عبر LAN</h3><p>شبكة داخلية فائقة السرعة – الطباعة فورية</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-coins"></i></div><h3>💰 توفير في التكلفة</h3><p>مش محتاج طابعة لكل جهاز – وفر آلاف الجنيهات</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-file-alt"></i></div><h3>📄 دعم كامل لكل البرامج</h3><p>Word، PDF، Browsers – كل حاجة هتشتغل</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-check-circle"></i></div><h3>✅ إعداد احترافي</h3><p>نضبط الإعدادات مره واحدة ومش هتواجه مشاكل تاني</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-store"></i></div><h3>💻 مناسب لكل الإنترنت كافيه</h3><p>Internet Cafe، Gaming Centers، Gaming Lounge</p></div>
+        </div>
+        
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Diskless Service -->
+<section class="section bg-light" id="diskless-service">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">⚡ SOKAR DISKLESS PRO</h2>
+        <p class="section-desc" data-aos="fade-up">خدمة التركيب عن بعد – تحويل الإنترنت كافيه إلى نظام تشغيل بدون قرص صلب</p>
+        <div class="service-media reverse" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/trusted-diskless.jpg" alt="Trusted diskless system" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>SOKAR DISKLESS PRO</span>
+                <h3>سيرفر مركزي لتشغيل كل الأجهزة</h3>
+                <p>الصورة بتوضح فكرة الديسكليس: كل الأجهزة تقلع من السيرفر، التحديثات تتم مرة واحدة، والأداء يبقى ثابت مع تقليل مشاكل الهاردات والصيانة اليومية.</p>
+                <div class="service-media-list">
+                    <div>✓ Boot من السيرفر بدون هارد داخلي</div>
+                    <div>✓ تحديث الألعاب والبرامج مركزيًا</div>
+                    <div>✓ أداء ثابت وسرعة أعلى في التشغيل</div>
+                </div>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Disk-less System Full/Half -->
+<section class="section bg-light" id="diskless-full-half">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">💻 Disk-less System (Full System | Half System)</h2>
+        <p class="section-desc" data-aos="fade-up">نظام تشغيل بدون قرص صلب كامل أو نصفي لتحسين الأداء وتقليل التكاليف</p>
+        <div class="service-media" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/diskless-central-server.jpg" alt="Diskless full system" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Full System Diskless</span>
+                <h3>نظام كامل بدون هارد</h3>
+                <p>تشغيل كامل للأجهزة من السيرفر المركزي، يشمل جميع التطبيقات والألعاب، مثالي للشبكات الكبيرة.</p>
+                <div class="service-media-list">
+                    <div>✓ تشغيل كامل من الشبكة</div>
+                    <div>✓ تحديث مركزي لكل شيء</div>
+                    <div>✓ أداء عالي وموثوقية</div>
+                </div>
+            </div>
+        </div>
+        <div class="service-media reverse" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/ccdisk-stable.jpg" alt="Diskless half system" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Half System Diskless</span>
+                <h3>نظام نصفي مختلط</h3>
+                <p>مزيج بين التشغيل المحلي والشبكي، يوفر التكاليف مع الحفاظ على الأداء للشبكات الصغيرة.</p>
+                <div class="service-media-list">
+                    <div>✓ تشغيل مختلط محلي/شبكي</div>
+                    <div>✓ توفير في التكاليف</div>
+                    <div>✓ مناسب للمشاريع الصغيرة</div>
+                </div>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Full Games Pack -->
+<section class="section" id="games-pack">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🎮 Full Games (Action | Multiply | Speed | Online) Pack</h2>
+        <p class="section-desc" data-aos="fade-up">حزم ألعاب كاملة في جميع الأنواع لمراكز الألعاب</p>
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-bolt"></i></div><h3>⚡ Action Games</h3><p>ألعاب حركة مثيرة وسريعة الإيقاع</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-users"></i></div><h3>👥 Multiply Games</h3><p>ألعاب متعددة اللاعبين للمتعة الجماعية</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-tachometer-alt"></i></div><h3>🏎️ Speed Games</h3><p>ألعاب سرعة وسباقات مثيرة</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-globe"></i></div><h3>🌐 Online Games</h3><p>ألعاب عبر الإنترنت للعب مع العالم</p></div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Game Menu -->
+<section class="section bg-light" id="game-menu">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🎯 Game Menu With Full Access Games</h2>
+        <p class="section-desc" data-aos="fade-up">قائمة ألعاب متكاملة مع وصول كامل لجميع الألعاب</p>
+        <div class="service-media" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-dashboard.jpg" alt="Game menu interface" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Full Access Menu</span>
+                <h3>وصول كامل للألعاب</h3>
+                <p>قائمة ألعاب سهلة الاستخدام توفر وصولاً فورياً لجميع الألعاب المتاحة في المركز.</p>
+                <div class="service-media-list">
+                    <div>✓ واجهة سهلة الاستخدام</div>
+                    <div>✓ وصول سريع للألعاب</div>
+                    <div>✓ إدارة محترفة للقوائم</div>
+                </div>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Traffic Games System -->
+<section class="section" id="traffic-system">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🚦 Traffic Games System (Network Management | Traffic Games and Management quota | Load Balance)</h2>
+        <p class="section-desc" data-aos="fade-up">نظام إدارة حركة الألعاب والشبكة مع توازن التحميل</p>
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-network-wired"></i></div><h3>🌐 Network Management</h3><p>إدارة الشبكة ومراقبة الحركة</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-gamepad"></i></div><h3>🎮 Traffic Games</h3><p>إدارة حركة الألعاب واللاعبين</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-chart-bar"></i></div><h3>📊 Management Quota</h3><p>إدارة الحصص والاستخدام</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-balance-scale"></i></div><h3>⚖️ Load Balance</h3><p>توازن التحميل على الشبكة</p></div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Internet Café Management -->
+<section class="section bg-light" id="cafe-management">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🏪 Internet Café Management Café Cashier (Smartlaunch | Gizmo)</h2>
+        <p class="section-desc" data-aos="fade-up">إدارة شاملة للإنترنت كافيه مع نظام الكاشير</p>
+        <div class="service-media reverse" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/smartlaunch-cafe.jpg" alt="Cafe management" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Smartlaunch & Gizmo</span>
+                <h3>إدارة الكافيه المتكاملة</h3>
+                <p>نظام إدارة شامل يشمل الكاشير والحجوزات والتقارير للإنترنت كافيه.</p>
+                <div class="service-media-list">
+                    <div>✓ نظام كاشير متطور</div>
+                    <div>✓ إدارة الحجوزات</div>
+                    <div>✓ تقارير مفصلة</div>
+                </div>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Computer Services -->
+<section class="section" id="computer-services">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🖥️ Computer Services (Software | Hardware | Security | Network | Design Skin-logo-banner)</h2>
+        <p class="section-desc" data-aos="fade-up">خدمات شاملة للحواسيب والشبكات</p>
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-code"></i></div><h3>💻 Software</h3><p>تطوير وتركيب البرمجيات</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-cogs"></i></div><h3>🔧 Hardware</h3><p>صيانة وتركيب الأجهزة</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><h3>🛡️ Security</h3><p>الحماية والأمان الرقمي</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-network-wired"></i></div><h3>🌐 Network</h3><p>إعداد وإدارة الشبكات</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-palette"></i></div><h3>🎨 Design</h3><p>تصميم الشعارات واللافتات</p></div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Creating Cyber Café -->
+<section class="section bg-light" id="cyber-cafe-creation">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🏗️ Creating your Cyber Café from the Beginning to the End</h2>
+        <p class="section-desc" data-aos="fade-up">إنشاء كافيه إنترنت من الصفر حتى التشغيل الكامل</p>
+        <div class="service-media" data-aos="fade-up">
+            <div class="service-media-image"><img loading="lazy" decoding="async" src="assets/gallery/internet-cafe-control-room.jpg" alt="Cyber cafe creation" onerror="this.src='https://placehold.co/600x400/1a1a2e/3b82f6?text=SokarManagement'"></div>
+            <div class="service-media-copy">
+                <span>Complete Setup</span>
+                <h3>من البداية للنهاية</h3>
+                <p>خدمة شاملة لإنشاء وإعداد كافيه إنترنت متكامل من التخطيط حتى التشغيل.</p>
+                <div class="service-media-list">
+                    <div>✓ تخطيط وتصميم المكان</div>
+                    <div>✓ تركيب الأجهزة والشبكات</div>
+                    <div>✓ تثبيت البرمجيات وتدريب الفريق</div>
+                </div>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PlayStation 4,3 -->
+<section class="section" id="ps4-ps3">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🎮 PlayStation 4,3 (Software | Hardware | Games)</h2>
+        <p class="section-desc" data-aos="fade-up">خدمات شاملة لبلايستيشن 4 و 3</p>
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card"><div class="service-icon"><i class="fas fa-code"></i></div><h3>💻 Software</h3><p>تعديل وتحديث البرمجيات</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-cogs"></i></div><h3>🔧 Hardware</h3><p>صيانة وإصلاح الأجهزة</p></div>
+            <div class="service-card"><div class="service-icon"><i class="fas fa-gamepad"></i></div><h3>🎮 Games</h3><p>تحميل وتثبيت الألعاب</p></div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card pricing-note">
+                <h3>📌 السعر يظهر فقط عبر المساعد الذكي</h3>
+                <p>الأسعار للخدمة التالية متاحة بعد الاستشارة مع المساعد الذكي للحصول على العرض الأنسب.</p>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> تحدث مع المساعد الذكي الآن</button>
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gizmo Crack Section -->
+<section class="section bg-light" id="gizmo-crack">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">🔓 Gizmo Crack - نسخة مكسورة من نظام Gizmo</h2>
+        <p class="section-desc" data-aos="fade-up">نسخة كاملة الوظائف من نظام إدارة الإنترنت كافيه مع إمكانية الاستخدام الدائم</p>
+        <div class="service-grid" data-aos="fade-up">
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-unlock"></i></div>
+                <h3>🔓 كراك كامل</h3>
+                <p>نسخة مكسورة مع جميع المميزات الأصلية</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-users"></i></div>
+                <h3>👥 إدارة المستخدمين</h3>
+                <p>نظام شامل لإدارة حسابات العملاء</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-clock"></i></div>
+                <h3>⏰ تتبع الوقت</h3>
+                <p>مراقبة دقيقة لوقت الاستخدام والفواتير</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>📊 تقارير مفصلة</h3>
+                <p>إحصائيات شاملة وتقارير مالية</p>
+            </div>
+        </div>
+        <div class="pricing-grid" data-aos="fade-up">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>🔥 Gizmo Crack</h3>
+                    <div class="pricing-price">
+                        <span class="current-price">3,500 ج.م</span>
+                        <span class="original-price">5,000 ج.م</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li>✅ ترخيص دائم</li>
+                    <li>✅ دعم فني شامل</li>
+                    <li>✅ تحديثات مجانية</li>
+                    <li>✅ ضمان الجودة</li>
+                </ul>
+                <button class="buy-btn" onclick="addToCart('Gizmo Crack', 3500, 'assets/programs/gizmo.png')">
+                    <i class="fas fa-shopping-cart"></i> أضف للسلة
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="section" id="testimonials">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">💬 آراء العملاء</h2>
+        <p class="section-desc" data-aos="fade-up">ما يقوله عملاؤنا عن خدماتنا ومنتجاتنا</p>
+        <div class="testimonials-grid" data-aos="fade-up">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                    </div>
+                    <span class="testimonial-service" style="background:#10b981; color:white; padding:4px 12px; border-radius:20px; font-size:0.75rem; font-weight:600;">ديسكليس</span>
+                </div>
+                <div class="testimonial-content">
+                    <p>"الخدمة تمام التمام في تركيب نظام الديسكليس. الأداء تحسن أوي والصيانة أصبحت أسهل كتير. شكراً لفريق SokarManagement الشامخة"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.2rem;">ع</div>
+                        <div>
+                            <strong style="color:white; display:block; margin-bottom:4px;">علاء الدين محمود</strong>
+                            <span style="color:#94a3b8; font-size:0.85rem;">صاحب إنترنت كافيه</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                    </div>
+                    <span class="testimonial-service" style="background:#3b82f6; color:white; padding:4px 12px; border-radius:20px; font-size:0.75rem; font-weight:600;">PS4</span>
+                </div>
+                <div class="testimonial-content">
+                    <p>"تعديل سوفت PS4 كان احترافي قوي جداً. الألعاب تعمل تمام والسعر ممتاز قوي. أنصح الكل بالتعامل معاهم من غير تردد"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.2rem;">و</div>
+                        <div>
+                            <strong style="color:white; display:block; margin-bottom:4px;">وائل عبدالمنعم</strong>
+                            <span style="color:#94a3b8; font-size:0.85rem;">مالك مركز ألعاب</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                        <i class="fas fa-star" style="color:#fbbf24;"></i>
+                    </div>
+                    <span class="testimonial-service" style="background:#8b5cf6; color:white; padding:4px 12px; border-radius:20px; font-size:0.75rem; font-weight:600;">Smartlaunch</span>
+                </div>
+                <div class="testimonial-content">
+                    <p>"نظام Smartlaunch خدعنا في إدارة الكافيه بكفاية عالي قوي جداً. التقارير مفصلة والواجهة سهلة الاستخدام أوي وما في حاجة غريبة فيها"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color:white; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.2rem;">س</div>
+                        <div>
+                            <strong style="color:white; display:block; margin-bottom:4px;">سارة إبراهيم</strong>
+                            <span style="color:#94a3b8; font-size:0.85rem;">مديرة إنترنت كافيه</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section" id="contact">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">📞 فريق الدعم الفني – تحت أمرك 24/6</h2>
+        <div class="contact-grid">
+            <div class="contact-card"><i class="fas fa-phone-alt fa-3x"></i><h3>اتصال مباشر</h3><a href="tel:+201000291852">01000291852</a></div>
+            <div class="contact-card"><i class="fas fa-envelope fa-3x"></i><h3>البريد الإلكتروني</h3><a href="mailto:hemasokar23@gmail.com">hemasokar23@gmail.com</a></div>
+            <div class="contact-card"><i class="fab fa-whatsapp fa-3x"></i><h3>واتساب الدعم</h3><a href="https://wa.me/201000291852">01000291852</a></div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <p style="color:#aaa; margin-bottom:0.75rem; font-size:0.95rem;">طرق الدفع المتاحة:</p>
+            <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; align-items:center;">
+                <a href="https://payhip.com/KayanOmar" target="_blank" class="paypal-link" style="display:inline-flex;align-items:center;gap:6px;padding:0.5rem 1.25rem;border-radius:8px;font-weight:600; flex-direction:column; align-items:flex-start;">
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-globe"></i> موقعنا</span>
+                    <span style="font-size:0.78rem; color:#94a3b8; margin-top:0.2rem;">payhip.com/KayanOmar</span>
+                </a>
+                <a href="https://paypal.me/hemasokar23" target="_blank" class="payhip-link" style="display:inline-flex;align-items:center;gap:6px;padding:0.5rem 1.25rem;border-radius:8px;"><i class="fab fa-paypal"></i> PayPal</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="footer">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; padding-bottom: 2rem;">
+            <div>
+                <h3 style="color:white; margin-bottom:0.75rem;">🏆 SokarManagement</h3>
+                <p style="color:#aaa; font-size:0.9rem; line-height:1.6;">الريادة في أنظمة إدارة مراكز الألعاب والإنترنت كافيه – تراخيص دائمة وخدمة احترافية.</p>
+            </div>
+            <div>
+                <h4 style="color:white; margin-bottom:0.75rem;">روابط سريعة</h4>
+                <div style="display:flex; flex-direction:column; gap:0.4rem;">
+                    <a href="#home" style="color:#aaa; text-decoration:none; font-size:0.9rem;"><i class="fas fa-chevron-left" style="font-size:0.7rem;margin-left:4px;"></i>الرئيسية</a>
+                    <a href="#products" style="color:#aaa; text-decoration:none; font-size:0.9rem;"><i class="fas fa-chevron-left" style="font-size:0.7rem;margin-left:4px;"></i>المتجر</a>
+                    <a href="#diskless-service" style="color:#aaa; text-decoration:none; font-size:0.9rem;"><i class="fas fa-chevron-left" style="font-size:0.7rem;margin-left:4px;"></i>أنظمة ديسكليس</a>
+                    <a href="#cafe-management" style="color:#aaa; text-decoration:none; font-size:0.9rem;"><i class="fas fa-chevron-left" style="font-size:0.7rem;margin-left:4px;"></i>إدارة الكافيه</a>
+                    <a href="#contact" style="color:#aaa; text-decoration:none; font-size:0.9rem;"><i class="fas fa-chevron-left" style="font-size:0.7rem;margin-left:4px;"></i>اتصل بنا</a>
+                </div>
+            </div>
+            <div>
+                <h4 style="color:white; margin-bottom:0.75rem;">تواصل معنا</h4>
+                <div style="display:flex; flex-direction:column; gap:0.5rem;">
+                    <a href="tel:+201000291852" style="color:#aaa; text-decoration:none; font-size:0.9rem; display:flex; align-items:center; gap:6px;"><i class="fas fa-phone-alt" style="color:#3b82f6;"></i>01000291852</a>
+                    <a href="mailto:hemasokar23@gmail.com" style="color:#aaa; text-decoration:none; font-size:0.9rem; display:flex; align-items:center; gap:6px;"><i class="fas fa-envelope" style="color:#3b82f6;"></i>hemasokar23@gmail.com</a>
+                    <a href="https://wa.me/201000291852" target="_blank" style="color:#aaa; text-decoration:none; font-size:0.9rem; display:flex; align-items:center; gap:6px;"><i class="fab fa-whatsapp" style="color:#25D366;"></i>واتساب الدعم</a>
+                    <a href="https://payhip.com/KayanOmar" target="_blank" style="color:#aaa; text-decoration:none; font-size:0.9rem; display:flex; flex-direction:column; gap:3px; align-items:flex-start;">
+                        <span style="display:inline-flex; align-items:center; gap:6px;"><i class="fas fa-globe" style="color:#3b82f6;"></i>موقعنا</span>
+                        <span style="font-size:0.78rem; color:#94a3b8;">payhip.com/KayanOmar</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr style="margin: 0 0 1.5rem; border-color: #1a1a1a;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+            <p style="color:#666; font-size:0.85rem; margin:0;">© 2026 SokarManagement – جميع الحقوق محفوظة</p>
+            <div style="display:flex; gap:0.75rem;">
+                <a href="https://wa.me/201000291852" target="_blank" style="width:34px;height:34px;border-radius:50%;background:#1a1a1a;display:flex;align-items:center;justify-content:center;color:#25D366;font-size:1rem;text-decoration:none;" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:hemasokar23@gmail.com" style="width:34px;height:34px;border-radius:50%;background:#1a1a1a;display:flex;align-items:center;justify-content:center;color:#3b82f6;font-size:1rem;text-decoration:none;" aria-label="إيميل"><i class="fas fa-envelope"></i></a>
+                <a href="https://payhip.com/KayanOmar" target="_blank" style="width:34px;height:34px;border-radius:50%;background:#1a1a1a;display:flex;align-items:center;justify-content:center;color:#aaa;font-size:1rem;text-decoration:none;" aria-label="موقعنا"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a class="floating-whatsapp" href="https://wa.me/201000291852" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<button id="scrollTopBtn" class="scroll-top-btn" aria-label="العودة للأعلى" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-widget" id="chatbotWidget">
+    <div class="chatbot-header">
+        <div class="chatbot-avatar">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div class="chatbot-info">
+            <h4>Sokar AI Assistant</h4>
+            <span class="chatbot-status">● Online</span>
+        </div>
+        <button class="chatbot-close" onclick="toggleChatbot()">&times;</button>
+    </div>
+    <div class="chatbot-messages" id="chatbotMessages">
+        <div class="message bot-message">
+            <div class="message-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="message-content">
+                <p>أهلاً بيك في Sokar! 👋<br>أنا هنا أساعدك تلاقي الحل المناسب ليك.<br>إيه اللي محتاجه؟</p>
+                <span class="message-time">الآن</span>
+            </div>
+        </div>
+    </div>
+    <div class="chatbot-input">
+        <input type="text" id="chatbotInput" placeholder="اكتب رسالتك هنا..." onkeypress="handleChatbotKeyPress(event)">
+        <button onclick="sendChatbotMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+    <div class="chatbot-quick-replies" id="chatbotQuickReplies"></div>
+</div>
+
+<button class="chatbot-toggle" id="chatbotToggle" onclick="toggleChatbot()">
+    <i class="fas fa-comments"></i>
+    <span class="chatbot-notification" id="chatbotNotification" style="display: none;"></span>
+</button>
+
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header"><h3><i class="fas fa-shopping-cart"></i> سلة المشتريات</h3><span onclick="toggleCart()" style="font-size: 2rem; cursor:pointer;">&times;</span></div>
+    <div id="cartItemsList">السلة فارغة</div>
+    <div class="cart-total">الإجمالي: <span id="cartTotalAmount">0 EGP</span></div>
+    <button class="btn btn-primary" style="width:100%; margin-top:1rem;" onclick="checkout()"><i class="fab fa-whatsapp"></i> تأكيد الشراء عبر واتساب</button>
+</div>
+<script>
+/* ===== language.js ===== */
+'use strict';
+
+let currentLang = localStorage.getItem('SokarLang') || 'ar';
+
+    
+const translations = {
+        ar: {
+            dir: "rtl",
+            langButton: "English",
+            cart: "السلة",
+            addToCart: "إضافة للسلة",
+            emptyCart: "🛒 السلة فارغة",
+            total: "الإجمالي:",
+            checkout: '<i class="fab fa-whatsapp"></i> تأكيد الشراء عبر واتساب',
+            added: "أُضيفت",
+            removed: "🗑️ تم الحذف",
+            emptyNotice: "❌ السلة فارغة",
+            whatsappIntro: "مرحباً، أرغب في شراء المنتجات التالية من SokarMangment:\\n",
+            checkoutNotice: "🎉 تم توجيهك إلى واتساب لإتمام الطلب"
+        },
+        en: {
+            dir: "ltr",
+            langButton: "العربية",
+            cart: "Cart",
+            addToCart: "Add to cart",
+            emptyCart: "🛒 Cart is empty",
+            total: "Total:",
+            checkout: '<i class="fab fa-whatsapp"></i> Confirm order via WhatsApp',
+            added: "added",
+            removed: "🗑️ Removed",
+            emptyNotice: "❌ Cart is empty",
+            whatsappIntro: "Hello, I want to buy the following products from SokarMangment:\\n",
+            checkoutNotice: "🎉 Opening WhatsApp to complete your order"
+        }
+    };
+
+    const pageText = {
+        ar: {
+            logoSub: "تراخيص دائمة – أنظمة متطورة",
+            nav: [
+                "الرئيسية",
+                "المتجر",
+                "أنظمة ديسكليس",
+                "SOKAR DISKLESS PRO",
+                "كامل / نصفي",
+                "نظام الحركة",
+                "الألعاب",
+                "حزم الألعاب",
+                "قائمة الألعاب",
+                "PS4 – تعديل وألعاب",
+                "PS4 / PS3 خدمات",
+                "إدارة الكافيه",
+                "Smartlaunch / Gizmo",
+                "ريموت ديسكتوب",
+                "مشاركة الطابعة",
+                "إنشاء كافيه من الصفر",
+                "خدمات الحواسيب",
+                "الشرح",
+                "الصور",
+                "اتصل بنا"
+            ],
+            heroTitle: "SokarMangment<br>حلول التشغيل وإدارة مراكز الألعاب",
+            heroDesc: "CCBoot · CCDISK · Smartlaunch · Gizmo – تراخيص دائمة وأسعار تنافسية",
+            primaryCta: '<i class="fas fa-rocket"></i> تسوق الآن',
+            secondaryCta: '<i class="fas fa-headset"></i> خدماتنا',
+            productsTitle: "🔥 منتجاتنا – ترخيص دائم",
+            productsDesc: "أحدث إصدارات أنظمة التشغيل بدون قرص صلب وإدارة المراكز",
+            explainTitle: "شرح الخدمات والحلول",
+            explainDesc: "كل خدمة موضحة بصريًا وباختصار عربي/English عشان العميل يفهم القيمة بسرعة",
+            galleryTitle: "صور من الحلول",
+            galleryDesc: "لقطات مختارة تعرض تجربة الأنظمة والخدمات بأسلوب واضح يناسب مراكز الألعاب والإنترنت كافيه",
+            ps4Badge: "🎮 بلايستيشن 4",
+            ps4Title: "🎮 PS4 – تعديل سوفت + تحميل ألعاب",
+            ps4Desc: "استمتع بأقوى ألعاب PlayStation 4 باللغة العربية وبأسعار مميزة",
+            remoteBadge: "🎮 GameSync Remote Control",
+            remoteTitle: "🖥️ نظام ريموت ديسكتوب لوكال للإنترنت كافيه",
+            remoteDesc: "تحكّم في كل أجهزة الإنترنت كافيه بسهولة ومن مكان واحد بدون الحاجة للإنترنت",
+            printerBadge: "🖨️ GameSync Print Server",
+            printerTitle: "🖨️ نظام مشاركة الطابعة للإنترنت كافيه",
+            printerDesc: "اطبع من أي جهاز في الإنترنت كافيه بسهولة ومن غير تعقيد",
+            disklessTitle: "⚡ SOKAR DISKLESS PRO",
+            disklessDesc: "خدمة التركيب عن بعد – تحويل الإنترنت كافيه إلى نظام تشغيل بدون قرص صلب",
+            contactTitle: "📞 فريق الدعم الفني – تحت أمرك 24/6"
+        },
+        en: {
+            logoSub: "Lifetime licenses · Advanced systems",
+            nav: [
+                "Home",
+                "Store",
+                "Diskless Systems",
+                "SOKAR DISKLESS PRO",
+                "Full / Half",
+                "Traffic System",
+                "Games",
+                "Game Packs",
+                "Game Menu",
+                "PS4 – Jailbreak & Games",
+                "PS4 / PS3 Services",
+                "Cafe Management",
+                "Smartlaunch / Gizmo",
+                "Remote Desktop",
+                "Printer Sharing",
+                "Cyber Cafe Creation",
+                "Computer Services",
+                "Explain",
+                "Gallery",
+                "Contact"
+            ],
+            heroTitle: "SokarMangment<br>Internet Cafe Operating Solutions",
+            heroDesc: "CCBoot · CCDISK · Smartlaunch · Gizmo · Lifetime licenses at competitive prices",
+            primaryCta: '<i class="fas fa-rocket"></i> Shop now',
+            secondaryCta: '<i class="fas fa-headset"></i> Services',
+            productsTitle: "🔥 Products · Lifetime License",
+            productsDesc: "Latest diskless boot and internet cafe management systems",
+            explainTitle: "Service Explanations",
+            explainDesc: "Each solution is explained visually in Arabic/English so customers understand the value quickly",
+            galleryTitle: "Solution Gallery",
+            galleryDesc: "The images you sent are now used inside the website to present the systems professionally",
+            ps4Badge: "🎮 PlayStation 4",
+            ps4Title: "🎮 PS4 Software Mod + Game Installation",
+            ps4Desc: "Enjoy powerful PlayStation 4 games with Arabic support and competitive prices",
+            remoteBadge: "🎮 GameSync Remote Control",
+            remoteTitle: "🖥️ Local Remote Desktop for Internet Cafes",
+            remoteDesc: "Control all internet cafe PCs easily from one place without needing internet access",
+            printerBadge: "🖨️ GameSync Print Server",
+            printerTitle: "🖨️ Printer Sharing System for Internet Cafes",
+            printerDesc: "Print from any internet cafe PC easily and without extra complexity",
+            disklessTitle: "⚡ SOKAR DISKLESS PRO",
+            disklessDesc: "Remote installation service to turn your internet cafe into a diskless boot system",
+            contactTitle: "📞 Technical Support Team · Available 24/6"
+        }
+    };
+
+    
+function setHtml(selector, html) {
+        const el = document.querySelector(selector);
+        if(el) el.innerHTML = html;
+    }
+
+    function applyLanguage(lang) {
+        currentLang = lang;
+        localStorage.setItem('SokarLang', lang);
+        const t = translations[lang];
+        const p = pageText[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = t.dir;
+        document.body.dir = t.dir;
+        
+        // Update language button
+        document.getElementById('langText').innerText = t.langButton;
+        document.getElementById('langTextTop').innerText = t.langButton;
+        
+        // Update logo subtitle
+        setHtml('.logo p', p.logoSub);
+        
+        // Update header buttons
+        const whatsappBtn = document.querySelector('.topbar-whatsapp-btn span');
+        if(whatsappBtn) whatsappBtn.innerText = lang === 'ar' ? 'واتساب' : 'WhatsApp';
+        
+        const aiBtn = document.querySelector('.topbar-ai-btn span');
+        if(aiBtn) aiBtn.innerText = lang === 'ar' ? 'المساعد الذكي' : 'Smart Assistant';
+        
+        // Update cart labels everywhere
+        const cartLabel = document.getElementById('cartLabel');
+        if(cartLabel) cartLabel.innerText = lang === 'ar' ? 'السلة' : 'Cart';
+        
+        const cartBtnText = document.querySelectorAll('.cart-btn');
+        cartBtnText.forEach(btn => {
+            const span = btn.querySelector('span');
+            if(span && span.textContent.includes('سلة') || span.textContent.includes('Cart')) {
+                span.innerText = lang === 'ar' ? 'السلة' : 'Cart';
+            }
+        });
+        
+        // Update navigation (keep icons, translate text)
+        document.querySelectorAll('#navLinks a').forEach((link, index) => {
+            const icon = link.querySelector('i')?.outerHTML || '';
+            link.innerHTML = `${icon} ${p.nav[index]}`;
+        });
+        
+        // Update main sections
+        setHtml('#home h1', p.heroTitle);
+        setHtml('#home p', p.heroDesc);
+        setHtml('#home .btn-primary', p.primaryCta);
+        setHtml('#home .btn-outline', p.secondaryCta);
+        setHtml('#products .section-title', p.productsTitle);
+        setHtml('#products .section-desc', p.productsDesc);
+        setHtml('#service-explain .section-title', p.explainTitle);
+        setHtml('#service-explain .section-desc', p.explainDesc);
+        setHtml('#visual-gallery .section-title', p.galleryTitle);
+        setHtml('#visual-gallery .section-desc', p.galleryDesc);
+        setHtml('#ps4-service .urgent-badge', p.ps4Badge);
+        setHtml('#ps4-service .section-title', p.ps4Title);
+        setHtml('#ps4-service .section-desc', p.ps4Desc);
+        setHtml('#remote-service .urgent-badge', p.remoteBadge);
+        setHtml('#remote-service .section-title', p.remoteTitle);
+        setHtml('#remote-service .section-desc', p.remoteDesc);
+        setHtml('#printer-service .urgent-badge', p.printerBadge);
+        setHtml('#printer-service .section-title', p.printerTitle);
+        setHtml('#printer-service .section-desc', p.printerDesc);
+        setHtml('#diskless-service .section-title', p.disklessTitle);
+        setHtml('#diskless-service .section-desc', p.disklessDesc);
+        setHtml('#contact .section-title', p.contactTitle);
+        
+        // ===== CURRENCY CONVERSION & PRICE UPDATES =====
+        const isEn = currentLang === 'en';
+        const rate = 50;
+        
+        // Update all product prices
+        updateAllPrices(isEn, rate);
+        
+        // Tagged Text Translation
+        document.querySelectorAll('.trans-text').forEach(el => {
+            el.innerText = isEn ? el.getAttribute('data-en') : el.getAttribute('data-ar');
+        });
+
+        renderProducts();
+        updateCartUI();
+        if (typeof initChatbot === 'function') initChatbot();
+    }
+
+    function updateAllPrices(isEn, rate) {
+        // Update all .price elements in product cards
+        document.querySelectorAll('.price').forEach(el => {
+            const text = el.innerText.trim();
+            // Extract EGP value
+            const egpMatch = text.match(/(\d+(?:,\d+)*)/);
+            if (egpMatch) {
+                const egp = parseInt(egpMatch[1].replace(/,/g, ''));
+                const usd = Math.round(egp / rate);
+                el.innerText = isEn ? '$' + usd.toLocaleString() : egp.toLocaleString() + ' EGP';
+            }
+        });
+        
+        // Update offer original prices
+        document.querySelectorAll('.offer-original-price').forEach(el => {
+            const text = el.innerText.trim();
+            const egpMatch = text.match(/(\d+(?:,\d+)*)/);
+            if (egpMatch) {
+                const egp = parseInt(egpMatch[1].replace(/,/g, ''));
+                const usd = Math.round(egp / rate);
+                el.innerText = isEn ? '$' + usd.toLocaleString() : egp.toLocaleString() + ' EGP';
+            }
+        });
+        
+        // Update pricing card prices
+        document.querySelectorAll('.price-big').forEach(el => {
+            const text = el.innerText.trim();
+            const egpMatch = text.match(/(\d+(?:,\d+)*)/);
+            if (egpMatch) {
+                const egp = parseInt(egpMatch[1].replace(/,/g, ''));
+                const usd = Math.round(egp / rate);
+                const newPrice = isEn ? '$' + usd.toLocaleString() : egp.toLocaleString() + ' EGP';
+                el.innerText = newPrice;
+            }
+        });
+        
+        // Update cart total
+        const cartTotal = document.getElementById('cartTotalAmount');
+        if (cartTotal) {
+            const text = cartTotal.innerText.trim();
+            const egpMatch = text.match(/(\d+(?:,\d+)*)/);
+            if (egpMatch) {
+                const egp = parseInt(egpMatch[1].replace(/,/g, ''));
+                const usd = Math.round(egp / rate);
+                cartTotal.innerText = isEn ? '$' + usd.toLocaleString() : egp.toLocaleString() + ' EGP';
+            }
+        }
+    }
+
+document.addEventListener('DOMContentLoaded', () => {
+    applyLanguage(currentLang);
+});
+</script>
+<script>
+/* ===== products.js ===== */
+'use strict';
+
+const USD_RATE = 50;
+const DISCOUNT = 0.7; // 30% off for first 10 subscribers
+
+const products = [
+    {
+        id: 1,
+        name: "CCBoot UEFI Secure Boot",
+        badge: { ar: "🔥 الأحدث", en: "🔥 Latest" },
+        desc: { ar: "نظام التشغيل بدون قرص صلب يدعم UEFI", en: "Diskless boot system with UEFI support" },
+        price: 2450, originalPrice: 3500,
+        currency: "EGP",
+        period: { ar: "ترخيص دائم", en: "Lifetime license" },
+        image: "assets/programs/ccboot.png",
+        features: { ar: ["دعم UEFI", "إقلاع سريع"], en: ["UEFI support", "Fast boot"] }
+    },
+    {
+        id: 2,
+        name: "CCDISK 2022 STABLE",
+        badge: { ar: "⚡ مستقر", en: "⚡ Stable" },
+        desc: { ar: "إدارة القرص السحابي للشبكات", en: "Cloud disk management for local networks" },
+        price: 2450, originalPrice: 3500,
+        currency: "EGP",
+        period: { ar: "ترخيص دائم", en: "Lifetime license" },
+        image: "assets/programs/ccdisk.png",
+        features: { ar: ["ذاكرة تخزين مؤقت", "دعم آلاف الأجهزة"], en: ["Smart caching", "Supports large networks"] }
+    },
+    {
+        id: 3,
+        name: "Smartlaunch 4.8.939",
+        badge: { ar: "🏆 احترافي", en: "🏆 Pro" },
+        desc: { ar: "نظام إدارة مراكز الألعاب والإنترنت كافيه", en: "Internet cafe and gaming center management system" },
+        price: 3500, originalPrice: 5000,
+        currency: "EGP",
+        period: { ar: "ترخيص دائم", en: "Lifetime license" },
+        image: "assets/programs/smartlaunch.png",
+        features: { ar: ["واجهة جذابة", "تقارير شاملة"], en: ["Modern interface", "Detailed reports"] }
+    },
+    {
+        id: 4,
+        name: "Gizmo Powered",
+        badge: { ar: "💎 مميز", en: "💎 Premium" },
+        desc: { ar: "نظام متكامل لإدارة الإنترنت كافيه", en: "Complete internet cafe management system" },
+        price: 3500, originalPrice: 5000,
+        currency: "EGP",
+        period: { ar: "ترخيص دائم", en: "Lifetime license" },
+        image: "assets/programs/gizmo.png",
+        features: { ar: ["نظام حجوزات", "دعم 24/7"], en: ["Booking system", "24/7 support"] }
+    },
+    {
+        id: 5,
+        name: "Gizmo Crack",
+        badge: { ar: "🔓 مكسور", en: "🔓 Cracked" },
+        desc: { ar: "نسخة كاملة الوظائف من نظام Gizmo مع إمكانية الاستخدام الدائم", en: "Full-featured cracked version of Gizmo system with lifetime usage" },
+        price: 3500, originalPrice: 5000,
+        currency: "EGP",
+        period: { ar: "ترخيص دائم", en: "Lifetime license" },
+        image: "assets/programs/gizmo.png",
+        features: { ar: ["كراك كامل", "إدارة المستخدمين", "تتبع الوقت", "تقارير مفصلة"], en: ["Full crack", "User management", "Time tracking", "Detailed reports"] }
+    },
+    {
+        id: 6,
+        name: "PC Games Collection",
+        badge: { ar: "🎮 ألعاب", en: "🎮 Games" },
+        desc: { ar: "مجموعة ألعاب الكمبيوتر الأكثر شعبية", en: "Most popular PC games collection" },
+        price: 0, originalPrice: 0,
+        currency: "EGP",
+        period: { ar: "سعر خاص للكمية", en: "Special quantity pricing" },
+        image: "assets/programs/pc-games.png",
+        features: { ar: ["ألعاب متنوعة", "تثبيت سريع"], en: ["Variety of games", "Quick install"] }
+    }
+];
+
+function renderProducts() {
+    const container = document.getElementById('productsGrid');
+    if (!container) return;
+    const searchInput = document.getElementById('productSearch');
+    const filterText = searchInput ? searchInput.value.toLowerCase() : '';
+    const t = translations[currentLang];
+    const isEn = currentLang === 'en';
+    
+    const filteredProducts = products.filter(p => 
+        p.name.toLowerCase().includes(filterText) || 
+        p.desc.ar.toLowerCase().includes(filterText) || 
+        p.desc.en.toLowerCase().includes(filterText)
+    );
+
+    if (filteredProducts.length === 0) {
+        container.innerHTML = `<p style="text-align:center;width:100%;color:#aaa;padding:2rem;">لا توجد نتائج مطابقة لبحثك</p>`;
+        return;
+    }
+
+    container.innerHTML = filteredProducts.map((product) => {
+        const hasDiscount = product.originalPrice > 0;
+        const originalEgp = hasDiscount ? `<span class="offer-original-price" style="font-size:0.9rem;display:block;margin-bottom:-0.2rem">${product.originalPrice.toLocaleString()} EGP</span>` : '';
+        const offerBadge = hasDiscount ? `<span class="first10-badge" style="position:relative;top:auto;left:auto;transform:none;display:inline-block;margin-bottom:0.5rem;font-size:0.68rem">🔥 أول 10 مشتركين</span>` : '';
+        const discountTag = hasDiscount ? `<span class="offer-discount-tag">وفر 30%</span>` : '';
+        let mainPrice, originalPriceHtml;
+        if (isEn) {
+            mainPrice = product.price > 0 ? `$${Math.round(product.price / USD_RATE).toLocaleString()}` : 'Ask for price';
+            originalPriceHtml = hasDiscount ? `<span class="offer-original-price">$${Math.round(product.originalPrice / USD_RATE).toLocaleString()}</span>` : '';
+        } else {
+            mainPrice = product.price > 0 ? `${product.price.toLocaleString()} EGP` : 'اسأل عن السعر';
+            originalPriceHtml = hasDiscount ? `<span class="offer-original-price">${product.originalPrice.toLocaleString()} EGP</span>` : '';
+        }
+        
+        const translatedOfferBadge = isEn ? '🔥 First 10 Subs' : '🔥 أول 10 مشتركين';
+        const translatedDiscountTag = isEn ? 'Save 30%' : 'وفر 30%';
+        const finalOfferBadge = hasDiscount ? `<span class="first10-badge" style="position:relative;top:auto;left:auto;transform:none;display:inline-block;margin-bottom:0.5rem;font-size:0.68rem">${translatedOfferBadge}</span>` : '';
+        const finalDiscountTag = hasDiscount ? `<span class="offer-discount-tag">${translatedDiscountTag}</span>` : '';
+
+        return `
+        <article class="product-card" data-aos="fade-up">
+            <div class="product-img"><img loading="lazy" decoding="async" src="${product.image}" alt="${product.name}"></div>
+            <div class="product-badge">${product.badge[currentLang]}</div>
+            <div class="product-info">
+                ${finalOfferBadge}
+                <h3>${product.name}</h3>
+                <p class="product-desc">${product.desc[currentLang]}</p>
+                <ul class="features-list">${product.features[currentLang].map((f) => `<li><i class="fas fa-check-circle feature-check-icon"></i> ${f}</li>`).join('')}</ul>
+                <div class="product-meta">
+                    <div class="price-note">${isEn ? 'Price via assistant' : 'السعر عبر المساعد الذكي'}</div>
+                    <span class="period">${product.period[currentLang]}</span>
+                </div>
+                <button class="buy-btn" onclick="toggleChatbot()"><i class="fas fa-robot"></i> ${isEn ? 'Ask Assistant' : 'اسأل المساعد الذكي'}</button>
+            </div>
+        </article>
+    `;
+    }).join('');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    const searchInput = document.getElementById('productSearch');
+    if (searchInput) {
+        searchInput.addEventListener('input', renderProducts);
+    }
+});
+</script>
+<script>
+/* ===== animations.js ===== */
+'use strict';
+
+if (window.AOS) {
+    AOS.init({ duration: 800, once: true, offset: 80, easing: 'ease-out-cubic' });
+}
+
+function showNotif(msg,bg) { let n = document.createElement('div'); n.innerText = msg; n.style.cssText = `position:fixed; bottom:20px; right:20px; background:${bg}; color:white; padding:12px 24px; border-radius:30px; z-index:9999; font-weight:bold;`; document.body.appendChild(n); setTimeout(()=>n.remove(), 3000); }
+
+function initScrollAnimations() {
+    const targets = document.querySelectorAll('.section, .product-card, .explain-card, .visual-card, .service-card, .ps4-card');
+    targets.forEach((el) => el.classList.add('reveal-on-scroll'));
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    targets.forEach((el) => observer.observe(el));
+}
+
+function initDynamicCardLighting() {
+    const cards = document.querySelectorAll('.product-card, .explain-card, .visual-card');
+    cards.forEach((card) => {
+        card.addEventListener('pointermove', (event) => {
+            const rect = card.getBoundingClientRect();
+            const x = ((event.clientX - rect.left) / rect.width) * 100;
+            const y = ((event.clientY - rect.top) / rect.height) * 100;
+            card.style.setProperty('--mx', `${x}%`);
+            card.style.setProperty('--my', `${y}%`);
+            if (window.matchMedia('(pointer: fine)').matches) {
+                const rotateY = (x - 50) * 0.08;
+                const rotateX = (50 - y) * 0.08;
+                card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translate3d(0,-6px,0)`;
+            }
+        });
+        card.addEventListener('pointerleave', () => {
+            card.style.transform = '';
+        });
+    });
+}
+
+function optimizeMediaLoading() {
+    document.querySelectorAll('img').forEach((img, index) => {
+        if (!img.hasAttribute('loading')) img.loading = index < 2 ? 'eager' : 'lazy';
+        if (!img.hasAttribute('decoding')) img.decoding = 'async';
+    });
+    document.querySelectorAll('video').forEach((video) => {
+        if (!video.hasAttribute('preload')) video.preload = 'metadata';
+    });
+}
+
+function initLoadingState() {
+    document.body.classList.add('is-loading');
+    requestAnimationFrame(() => {
+        document.body.classList.remove('is-loading');
+        document.body.classList.add('is-ready');
+    });
+}
+</script>
+<script>
+/* ===== cart.js ===== */
+'use strict';
+
+let cart = JSON.parse(localStorage.getItem('SokarCartFinal')) || [];
+
+    
+function addToCartProduct(product) { cart.push(product); localStorage.setItem('SokarCartFinal', JSON.stringify(cart)); updateCartUI(); showNotif(`✅ ${product.name} ${translations[currentLang].added}`, "#10b981"); }
+    function addToCartPS4(name, price) { cart.push({ id: Date.now(), name: name, price: price, currency: "EGP", period: "مرة واحدة", image: "assets/programs/gizmo.png" }); localStorage.setItem('SokarCartFinal', JSON.stringify(cart)); updateCartUI(); showNotif(`✅ ${name} ${translations[currentLang].added}`, "#10b981"); }
+    
+    function updateCartUI() {
+        document.getElementById('cartCount').innerText = cart.length;
+        document.getElementById('cartCountTop').innerText = cart.length;
+        const cartDiv = document.getElementById('cartItemsList');
+        const t = translations[currentLang];
+        document.getElementById('cartLabel').innerText = t.cart;
+        document.querySelector('.cart-total').childNodes[0].nodeValue = t.total + ' ';
+        document.querySelector('.cart-sidebar .btn-primary').innerHTML = t.checkout;
+        if(cart.length===0) { cartDiv.innerHTML = `<p style='text-align:center'>${t.emptyCart}</p>`; document.getElementById('cartTotalAmount').innerText = "0 EGP"; return; }
+        let html = '', total = 0;
+        cart.forEach((item,idx)=>{ total+=item.price; html+=`<div class="cart-item"><img class="cart-item-img" src="${item.image || 'https://placehold.co/50x50/2c2c2c/fff?text=🏆'}"><div><b>${item.name}</b><br>${item.price.toLocaleString()} EGP</div><button onclick="removeFromCart(${idx})" style="background:#ef4444; border:none; border-radius:50%; width:28px; color:white;">&times;</button></div>`; });
+        cartDiv.innerHTML = html;
+        document.getElementById('cartTotalAmount').innerText = total.toLocaleString() + " EGP";
+    }
+    function removeFromCart(idx) { cart.splice(idx,1); localStorage.setItem('SokarCartFinal', JSON.stringify(cart)); updateCartUI(); showNotif(translations[currentLang].removed, "#ef4444"); }
+    function toggleCart() { document.getElementById('cartSidebar').classList.toggle('open'); }
+    function checkout() {
+        if(cart.length===0){ showNotif(translations[currentLang].emptyNotice, "#ef4444"); return; }
+        let msg = translations[currentLang].whatsappIntro;
+        let total=0;
+        cart.forEach(p=>{ msg+=`- ${p.name} : ${p.price} EGP\n`; total+=p.price; });
+        msg+=`\n${translations[currentLang].total} ${total} EGP`;
+        window.open(`https://wa.me/201000291852?text=${encodeURIComponent(msg)}`,'_blank');
+        showNotif(translations[currentLang].checkoutNotice, "#10b981");
+    }
+    function scrollToContact() { document.getElementById('contact').scrollIntoView({ behavior: 'smooth' }); }
+</script>
+<script>
+/* ===== app.js ===== */
+'use strict';
+
+document.addEventListener('DOMContentLoaded', () => {
+    try { optimizeMediaLoading?.(); } catch (error) { console.warn(error); }
+    try { initLoadingState?.(); } catch (error) { document.body.classList.add('is-ready'); }
+
+    try {
+        if (typeof applyLanguage === 'function') {
+            applyLanguage(typeof currentLang === 'string' ? currentLang : 'ar');
+        } else if (typeof renderProducts === 'function') {
+            renderProducts();
+        }
+    } catch (error) {
+        console.warn('Language/render fallback:', error);
+        try { renderProducts?.(); } catch (renderError) { console.warn(renderError); }
+    }
+
+    document.querySelectorAll('.faq-question').forEach((question) => {
+        question.addEventListener('click', () => question.parentElement.classList.toggle('active'));
+    });
+
+    const langSwitch = document.getElementById('langSwitch');
+    const langSwitchTop = document.getElementById('langSwitchTop');
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    const cartSide = document.getElementById('cartSidebar');
+    const cartBtn = document.querySelector('.cart-btn');
+    const cartButtonTop = document.getElementById('cartButtonTop');
+
+    const toggleLang = () => typeof applyLanguage === 'function' && applyLanguage(currentLang === 'ar' ? 'en' : 'ar');
+    if (langSwitch)    langSwitch.addEventListener('click', toggleLang);
+    if (langSwitchTop) langSwitchTop.addEventListener('click', toggleLang);
+    if (menuToggle && navLinks) menuToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+
+    document.querySelectorAll('.nav-dropdown-toggle').forEach((toggle) => {
+        toggle.addEventListener('click', (event) => {
+            if (window.innerWidth <= 900) {
+                event.preventDefault();
+                const parent = toggle.closest('.nav-dropdown');
+                parent?.classList.toggle('open');
+            }
+        });
+    });
+
+    document.addEventListener('click', (event) => {
+        if (cartSide?.classList.contains('open') && !cartSide.contains(event.target) && !cartBtn?.contains(event.target)) {
+            cartSide.classList.remove('open');
+        }
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+            if (link.classList.contains('nav-dropdown-toggle') && window.innerWidth <= 900) {
+                return;
+            }
+            navLinks?.classList.remove('active');
+        });
+    });
+
+    // ===== Scroll-To-Top Button =====
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    if (scrollTopBtn) {
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+    }
+
+    try { initScrollAnimations?.(); } catch (error) { console.warn(error); }
+    try { initDynamicCardLighting?.(); } catch (error) { console.warn(error); }
+    try { initChatbot?.(); } catch (error) { console.warn(error); }
+});
+
+// â”€â”€â”€ AI Chatbot â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+let chatbotVisible = false;
+const chatbotContext = { stage: 'greeting' };
+
+// ─── Quick-reply sets ────────────────────────────────────────────────────────
+const QUICK_REPLIES = {
+    ar: {
+        greeting: [
+            { label: 'عندي إنترنت كافيه وعاوز أطوره',  value: 'عندي إنترنت كافيه' },
+            { label: 'عاوز أفتح مشروع جديد',            value: 'مشروع جديد' },
+            { label: 'عاوز أعرف الأسعار',               value: 'أسعار' },
+            { label: 'عندي PS4 وعاوز أعدله',            value: 'ps4' },
+            { label: 'محتاج دعم فني',                   value: 'دعم فني' },
+        ],
+        cafe_devices: [
+            { label: 'أقل من 10 أجهزة',   value: 'عندي 8 أجهزة' },
+            { label: '10 إلى 15 جهاز',    value: 'عندي 12 جهاز' },
+            { label: '15 إلى 25 جهاز',    value: 'عندي 20 جهاز' },
+            { label: '25 إلى 50 جهاز',    value: 'عندي 35 جهاز' },
+            { label: 'أكثر من 50 جهاز',   value: 'عندي 60 جهاز' },
+        ],
+        cafe_services: [
+            { label: '⚡ ديسكليس',         value: 'تفاصيل ديسكليس' },
+            { label: '🖥️ إدارة الكافيه',   value: 'تفاصيل إدارة الكافيه' },
+            { label: '🖱️ ريموت',           value: 'تفاصيل ريموت' },
+            { label: '🖨️ طابعة',           value: 'تفاصيل طابعة' },
+        ],
+        ps4: [
+            { label: 'تعديل سوفت PS4',    value: 'تفاصيل تعديل سوفت' },
+            { label: 'تحميل ألعاب PS4',   value: 'تفاصيل تحميل العاب' },
+        ],
+        order: [
+            { label: '📱 اطلب عبر واتساب',   value: 'طلب واتساب' },
+            { label: '💰 عرض الأسعار كاملة', value: 'أسعار' },
+            { label: '🔙 الرجوع للبداية',    value: 'أهلاً' },
+        ],
+        support: [
+            { label: '📱 واتساب',           value: 'واتساب' },
+            { label: '🔙 الرجوع للبداية',   value: 'أهلاً' },
+        ],
+    },
+    en: {
+        greeting: [
+            { label: 'I have a Cyber Cafe to upgrade',  value: 'have cafe' },
+            { label: 'Start a new project',             value: 'new project' },
+            { label: 'Show me prices',                  value: 'prices' },
+            { label: 'I have PS4 to modify',            value: 'ps4_en' },
+            { label: 'I need technical support',        value: 'support_en' },
+        ],
+        cafe_devices: [
+            { label: 'Less than 10 PCs',  value: '8 pcs' },
+            { label: '10 to 15 PCs',      value: '12 pcs' },
+            { label: '15 to 25 PCs',      value: '20 pcs' },
+            { label: '25 to 50 PCs',      value: '35 pcs' },
+            { label: 'More than 50 PCs',  value: '60 pcs' },
+        ],
+        cafe_services: [
+            { label: '⚡ Diskless',        value: 'diskless details' },
+            { label: '🖥️ Management',     value: 'management details' },
+            { label: '🖱️ Remote',         value: 'remote details' },
+            { label: '🖨️ Printer',        value: 'printer details' },
+        ],
+        ps4: [
+            { label: 'PS4 Jailbreak',     value: 'jailbreak details' },
+            { label: 'PS4 Games Download',value: 'games details' },
+        ],
+        order: [
+            { label: '📱 Order via WhatsApp',value: 'order whatsapp' },
+            { label: '💰 Show full prices',  value: 'prices' },
+            { label: '🔙 Back to start',     value: 'hello' },
+        ],
+        support: [
+            { label: '📱 WhatsApp',         value: 'whatsapp_en' },
+            { label: '🔙 Back to start',    value: 'hello' },
+        ],
+    }
+};
+
+// ─── Helper: parse number of devices from message ─────────────────────────
+function parseDeviceCount(msg) {
+    const normalized = msg.replace(/[٠-٩]/g, d => d.charCodeAt(0) - 0x0660);
+    const match = normalized.match(/(\d+)/);
+    return match ? parseInt(match[1], 10) : null;
+}
+
+function deviceTier(n) {
+    if (n <= 10)  return 'small';
+    if (n <= 25)  return 'medium';
+    return 'large';
+}
+
+function recommendForTier(tier, n) {
+    const isEn = typeof currentLang !== 'undefined' && currentLang === 'en';
+    const labelAr = n ? `(${n} جهاز)` : '';
+    const labelEn = n ? `(${n} PCs)` : '';
+    
+    const plansAr = {
+        small: {
+            text: `تمام! للكافيه الصغيرة ${labelAr} إليك الباقة المناسبة 💡\n\n` +
+                  `⚡ Sokar Diskless BASIC: 5,000 جنيه\n` +
+                  `🖱️ ريموت ديسكتوب BASIC (10 أجهزة): 2,500 جنيه\n` +
+                  `🖨️ مشاركة الطابعة BASIC: 1,500 جنيه\n\n` +
+                  `إيه اللي تحب تبدأ بيه؟`,
+        },
+        medium: {
+            text: `تمام! للكافيه المتوسطة ${labelAr} إليك الباقة المثالية 🎯\n\n` +
+                  `⚡ Sokar Diskless PRO: 8,500 جنيه\n` +
+                  `🖱️ ريموت ديسكتوب PRO (25 جهاز): 4,000 جنيه\n` +
+                  `🖥️ إدارة الكافيه (Smartlaunch/Gizmo): 6,000 جنيه\n\n` +
+                  `إيه اللي تحب تبدأ بيه؟`,
+        },
+        large: {
+            text: `ممتاز! للكافيه الكبيرة ${labelAr} إليك الحل الاحترافي 🚀\n\n` +
+                  `⚡ Sokar Diskless VIP: 12,000 جنيه\n` +
+                  `🖱️ ريموت ديسكتوب VIP (50+ جهاز): 6,000 جنيه\n` +
+                  `🖥️ إدارة الكافيه VIP: 6,000 جنيه\n\n` +
+                  `إيه اللي تحب تبدأ بيه؟`,
+        },
+    };
+
+    const plansEn = {
+        small: {
+            text: `Great! For a small cafe ${labelEn}, here is the suitable package 💡\n\n` +
+                  `⚡ Sokar Diskless BASIC: 5,000 EGP\n` +
+                  `🖱️ Remote Desktop BASIC (10 PCs): 2,500 EGP\n` +
+                  `🖨️ Printer Sharing BASIC: 1,500 EGP\n\n` +
+                  `What would you like to start with?`,
+        },
+        medium: {
+            text: `Great! For a medium cafe ${labelEn}, here is the perfect package 🎯\n\n` +
+                  `⚡ Sokar Diskless PRO: 8,500 EGP\n` +
+                  `🖱️ Remote Desktop PRO (25 PCs): 4,000 EGP\n` +
+                  `🖥️ Cafe Management (Smartlaunch/Gizmo): 6,000 EGP\n\n` +
+                  `What would you like to start with?`,
+        },
+        large: {
+            text: `Excellent! For a large cafe ${labelEn}, here is the professional solution 🚀\n\n` +
+                  `⚡ Sokar Diskless VIP: 12,000 EGP\n` +
+                  `🖱️ Remote Desktop VIP (50+ PCs): 6,000 EGP\n` +
+                  `🖥️ Cafe Management VIP: 6,000 EGP\n\n` +
+                  `What would you like to start with?`,
+        },
+    };
+    
+    return isEn ? plansEn[tier] : plansAr[tier];
+}
+
+// ─── Main message processor ──────────────────────────────────────────
+function processMessage(message) {
+    const msg = message.toLowerCase().trim();
+    const isEn = typeof currentLang !== 'undefined' && currentLang === 'en';
+    const langKey = isEn ? 'en' : 'ar';
+    const QR = QUICK_REPLIES[langKey];
+
+    // ── Greeting / reset ──────────────────────────────────────────
+    if (/أهلا|اهلا|مرحبا|السلام|مرحب|hello|hi|hey|start/.test(msg)) {
+        chatbotContext.stage = 'greeting';
+        return { 
+            text: isEn ? 'Hello again! 👋 How can I help you today?' : 'أهلاً بيك مجدداً! 👋 إيه اللي محتاجه؟', 
+            quickReplies: QR.greeting 
+        };
+    }
+
+    // ── New project ────────────────────────────────────────────
+    if (/مشروع جديد|أفتح مشروع|إنشاء|new project|create|creating|cyber cafe/.test(msg)) {
+        chatbotContext.stage = 'general';
+        return {
+            text: isEn ? 'Excellent! Starting a Cyber Cafe from scratch 🎯\n\n💰 Price: 15,000 EGP\n\n✓ Place & Network Planning\n✓ Hardware Setup\n✓ Software Installation\n✓ Staff Training\n\nWould you like to order now?' : 
+                         'ممتاز! خدمة إنشاء كافيه من الصفر 🎯\n\n💰 السعر: 15,000 جنيه\n\n✓ تخطيط المكان والشبكة\n✓ تركيب وتهيئة الأجهزة\n✓ تنصيب برامج الإدارة\n✓ تدريب الموظفين\n\nتحب تطلب الخدمة دلوقتي؟',
+            quickReplies: QR.order,
+        };
+    }
+
+    // ── Café owner -> ask device count ──────────────────────────────
+    if (/إنترنت كافيه|كافيه وعاوز|عندي كافيه|have cafe|upgrade cafe/.test(msg)) {
+        chatbotContext.stage = 'cafe_devices';
+        return {
+            text: isEn ? 'Great! To suggest the right package 💡\nHow many PCs do you have approximately?' : 
+                         'تمام! عشان أقترح عليك الباقة المناسبة 💡\nكام جهاز عندك في الكافيه تقريباً؟',
+            quickReplies: QR.cafe_devices,
+        };
+    }
+
+    // ── Device count (any number mentioned) ─────────────────────────
+    if (chatbotContext.stage === 'cafe_devices' || /جهاز|أجهزة|pc|pcs|كمبيوتر/.test(msg)) {
+        const n = parseDeviceCount(msg);
+        if (n !== null) {
+            const tier = deviceTier(n);
+            chatbotContext.stage = 'cafe_services';
+            const rec = recommendForTier(tier, n);
+            return { text: rec.text, quickReplies: QR.cafe_services };
+        }
+        if (/أكثر من 50|فوق 50|كبير|more than 50|above 50|large/.test(msg)) {
+            chatbotContext.stage = 'cafe_services';
+            return { text: recommendForTier('large', null).text, quickReplies: QR.cafe_services };
+        }
+        if (chatbotContext.stage === 'cafe_devices') {
+            return {
+                text: isEn ? 'Type the approximate number of PCs (e.g. 15) to get a package recommendation 👇' : 
+                             'اكتب عدد الأجهزة تقريباً (مثلاً: 15 جهاز) وهشرح لك الباقة المناسبة 👇',
+                quickReplies: QR.cafe_devices,
+            };
+        }
+    }
+
+    // ── Service details (from quick-reply buttons) ────────────────────
+    if (/تفاصيل ديسكليس|ديسكليس|diskless details|diskless/.test(msg)) {
+        return {
+            text: isEn ? '⚡ Sokar Diskless PRO – No Hard Drive System 💾\n\n🟢 BASIC (Up to 10 PCs): 3,500 EGP\n🔵 PRO (Up to 25 PCs): 5,950 EGP\n🟣 VIP (50+ PCs): 8,400 EGP\n\n✓ Boot from Server\n✓ Central Game Updates\n✓ Remote Installation\n\nOrder now?' :
+                         '⚡ Sokar Diskless PRO – تشغيل بدون قرص صلب 💾\n\n🟢 BASIC (حتى 10 أجهزة): 3,500 جنيه\n🔵 PRO   (حتى 25 جهاز):  5,950 جنيه\n🟣 VIP   (50+ جهاز):    8,400 جنيه\n\n✓ Boot من السيرفر بدون هارد داخلي\n✓ تحديث الألعاب والبرامج مركزياً\n✓ تركيب عن بُعد\n\nتحب تطلب الخدمة؟',
+            quickReplies: QR.order,
+            scrollTo: '#diskless-service',
+        };
+    }
+
+    if (/تفاصيل إدارة الكافيه|إدارة الكافيه|smartlaunch|gizmo|management details|management/.test(msg)) {
+        return {
+            text: isEn ? '🖥️ Cyber Cafe Management (Smartlaunch / Gizmo)\n\n💰 Price: 4,200 EGP\n\n✓ Advanced POS System\n✓ Session & Booking Management\n✓ Detailed Reports\n✓ Staff Training\n\nOrder now?' :
+                         '🖥️ إدارة الإنترنت كافيه (Smartlaunch / Gizmo)\n\n💰 السعر: 4,200 جنيه\n\n✓ نظام كاشير متطور\n✓ إدارة الحجوزات والجلسات\n✓ تقارير مفصلة يومية/شهرية\n✓ تدريب الموظفين\n\nتحب تطلب الخدمة؟',
+            quickReplies: QR.order,
+            scrollTo: '#cafe-management',
+        };
+    }
+
+    if (/جيزمو كراك|gizmo crack|كراك|gizmo.*crack|crack.*gizmo/.test(msg)) {
+        return {
+            text: isEn ? '🔓 Gizmo Crack - Full-featured Cracked Version\n\n💰 Price: 3,500 EGP (Lifetime license)\n\n✓ Full crack with all features\n✓ User management system\n✓ Time tracking & billing\n✓ Detailed reports & analytics\n✓ 24/7 technical support\n\nOrder now?' :
+                         '🔓 جيزمو كراك - نسخة مكسورة كاملة الوظائف\n\n💰 السعر: 3,500 جنيه (ترخيص دائم)\n\n✓ كراك كامل مع جميع المميزات\n✓ نظام إدارة المستخدمين\n✓ تتبع الوقت والفواتير\n✓ تقارير مفصلة وإحصائيات\n✓ دعم فني على مدار 24 ساعة\n\nتحب تطلب الآن؟',
+            quickReplies: QR.order,
+            scrollTo: '#gizmo-crack',
+        };
+    }
+
+    if (/تفاصيل ريموت|ريموت|remote details|remote/.test(msg)) {
+        return {
+            text: isEn ? '🖱️ Local Remote Desktop for Cafe\n\n🟢 BASIC (10 PCs): 1,750 EGP\n🔵 PRO (25 PCs): 2,800 EGP\n🟣 VIP (50+ PCs): 4,200 EGP\n\n✓ Full control from one server\n✓ Works without internet (LAN)\n✓ Instant power actions\n\nOrder now?' :
+                         '🖱️ ريموت ديسكتوب لوكال للإنترنت كافيه\n\n🟢 BASIC (10 أجهزة): 1,750 جنيه\n🔵 PRO   (25 جهاز):  2,800 جنيه\n🟣 VIP   (50+ جهاز): 4,200 جنيه\n\n✓ تحكم كامل من سيرفر واحد\n✓ يعمل بدون إنترنت خارجي (LAN)\n✓ تشغيل وإيقاف وإعادة تشغيل فورية\n\nتحب تطلب الخدمة؟',
+            quickReplies: QR.order,
+            scrollTo: '#remote-service',
+        };
+    }
+
+    if (/تفاصيل طابعة|طابع|printer details|printer/.test(msg)) {
+        return {
+            text: isEn ? '🖨️ Printer Sharing System\n\n🟢 BASIC (10 PCs): 1,050 EGP\n🔵 PRO (25 PCs): 1,750 EGP\n🟣 VIP (50+ PCs): 2,450 EGP\n\n✓ One printer for all PCs\n✓ Word, PDF, Web support\n✓ One-time professional setup\n\nOrder now?' :
+                         '🖨️ نظام مشاركة الطابعة\n\n🟢 BASIC (10 أجهزة): 1,050 جنيه\n🔵 PRO   (25 جهاز):  1,750 جنيه\n🟣 VIP   (50+ جهاز): 2,450 جنيه\n\n✓ طابعة واحدة لكل الأجهزة\n✓ دعم Word وPDF والمتصفحات\n✓ إعداد احترافي لمرة واحدة\n\nتحب تطلب الخدمة؟',
+            quickReplies: QR.order,
+            scrollTo: '#printer-service',
+        };
+    }
+
+    // ── PS4 ───────────────────────────────────────────────
+    if (/ps4|ps3|بلايستيشن|playstation|أعدله|ps4_en/.test(msg)) {
+        chatbotContext.stage = 'ps4';
+        return {
+            text: isEn ? 'Alright! Here are our PS4 services 🎮\nWhat exactly do you need?' : 
+                         'تمام! خدمات PS4 عندنا 🎮\nإيه اللي محتاجه بالظبط؟',
+            quickReplies: QR.ps4,
+        };
+    }
+
+    if (/تفاصيل تعديل سوفت|تعديل سوفت|jailbreak details|jailbreak/.test(msg)) {
+        return {
+            text: isEn ? '🔓 PS4 Jailbreak\n\n💰 Price: 210 EGP\n\n✓ Supports Firmware 13 or lower\n✓ Play without buying games\n✓ Stable & safe performance\n✓ Post-service support\n\nOrder now?' :
+                         '🔓 تعديل سوفت PS4\n\n💰 السعر: 210 جنيه\n\n✓ يدعم Firmware 13 أو أقل\n✓ تشغيل ألعاب بدون شراء\n✓ أداء ثابت وآمن\n✓ دعم فني بعد التعديل\n\nتحب تطلب الخدمة؟',
+            quickReplies: QR.order,
+            scrollTo: '#ps4-service',
+        };
+    }
+
+    if (/تفاصيل تحميل|تحميل.*لعب|لعب.*ps4|games details|download games/.test(msg)) {
+        return {
+            text: isEn ? '🎮 PS4 Games Download\n\n💰 Price: 53 EGP / Game\n\n✓ All available games\n✓ Arabic support\n✓ Fast & pro download\n✓ Latest versions\n\nOrder now?' :
+                         '🎮 تحميل ألعاب PS4\n\n💰 السعر: 53 جنيه / للعبة\n\n✓ جميع الألعاب المتاحة\n✓ دعم اللغة العربية\n✓ تحميل سريع واحترافي\n✓ أحدث الإصدارات\n\nتحب تطلب؟',
+            quickReplies: QR.order,
+            scrollTo: '#ps4-service',
+        };
+    }
+
+    // ── Prices ────────────────────────────────────────────
+    if (/سعر|كم|price|cost|أسعار|prices/.test(msg)) {
+        chatbotContext.stage = 'general';
+        return {
+            text: isEn ? '💰 Our Prices (Lifetime licenses - 30% OFF):\n\n• CCBoot UEFI: 2,450 EGP\n• CCDISK: 2,450 EGP\n• Smartlaunch: 3,500 EGP\n• Gizmo: 3,500 EGP\n• Gizmo Crack: 3,500 EGP\n• PS4 Jailbreak: 210 EGP\n• PS4 Game: 53 EGP' :
+                         '💰 أسعارنا (تراخيص دائمة - السعر بعد خصم 30%):\n\n• CCBoot UEFI:    2,450 جنيه\n• CCDISK:         2,450 جنيه\n• Smartlaunch:    3,500 جنيه\n• Gizmo:          3,500 جنيه\n• Gizmo Crack:    3,500 جنيه\n• تعديل PS4:       210  جنيه\n• تحميل لعبة PS4:  53   جنيه',
+            quickReplies: QR.cafe_services,
+        };
+    }
+
+    // ── Order / WhatsApp ──────────────────────────────────
+    if (/طلب|اطلب|واتساب|whatsapp|order/.test(msg)) {
+        return {
+            text: isEn ? 'Great! Contact us directly on WhatsApp to confirm:\n\n<a href="https://wa.me/201000291852?text=Hello, I used the AI Assistant and I want to place an order from SokarMangment" target="_blank" style="display:inline-block; margin-top:5px; background:#10b981; color:white; padding:8px 16px; border-radius:20px; text-decoration:none;"><i class="fab fa-whatsapp"></i> Click to open WhatsApp</a>' :
+                         'ممتاز! تواصل معنا عبر واتساب الآن لتأكيد طلبك:\n\n<a href="https://wa.me/201000291852?text=مرحباً، لقد تواصلت مع المساعد الذكي وأود إتمام طلب خدمة من موقع SokarMangment" target="_blank" style="display:inline-block; margin-top:5px; background:#10b981; color:white; padding:8px 16px; border-radius:20px; text-decoration:none;"><i class="fab fa-whatsapp"></i> اضغط هنا لفتح واتساب</a>',
+            quickReplies: QR.support,
+        };
+    }
+
+    // ── Support ──────────────────────────────────────────
+    if (/دعم|support|مساعد|help|support_en|whatsapp_en/.test(msg)) {
+        return {
+            text: isEn ? 'Support team is available 24/6 🛠️\n\n📱 WhatsApp: 01000291852\n📧 hemasokar23@gmail.com\n📞 01000291852' :
+                         'فريق الدعم متاح 24/6 🛠️\n\n📱 واتساب: 01000291852\n📧 hemasokar23@gmail.com\n📞 01000291852',
+            quickReplies: QR.support,
+        };
+    }
+
+    // ── Default ───────────────────────────────────────────
+    return {
+        text: isEn ? 'I didn\'t quite catch that 🤔\nBut I can help you with these 👇' :
+                     'مش فاهم قصدك كويس 🤔\nبس أنا هنا أساعدك في أي حاجة من دي 👇',
+        quickReplies: QR.greeting,
+    };
+}
+
+function initChatbot() {
+    const langKey = (typeof currentLang !== 'undefined' && currentLang === 'en') ? 'en' : 'ar';
+    updateQuickReplies(QUICK_REPLIES[langKey].greeting);
+    setTimeout(() => {
+        if (!chatbotVisible) showChatbotNotification();
+    }, 10000);
+}
+
+function toggleChatbot() {
+    const widget = document.getElementById('chatbotWidget');
+    const notification = document.getElementById('chatbotNotification');
+    chatbotVisible = !chatbotVisible;
+    if (chatbotVisible) {
+        widget.style.display = 'flex';
+        if (notification) notification.style.display = 'none';
+        setTimeout(() => {
+            const messages = document.getElementById('chatbotMessages');
+            if (messages) messages.scrollTop = messages.scrollHeight;
+        }, 100);
+    } else {
+        widget.style.display = 'none';
+    }
+}
+
+function showChatbotNotification() {
+    const notification = document.getElementById('chatbotNotification');
+    if (notification) {
+        notification.style.display = 'flex';
+        notification.textContent = '!';
+        setTimeout(() => { notification.style.display = 'none'; }, 5000);
+    }
+}
+
+function updateQuickReplies(buttons) {
+    const container = document.getElementById('chatbotQuickReplies');
+    if (!container) return;
+    container.innerHTML = '';
+    (buttons || []).forEach(({ label, value }) => {
+        const btn = document.createElement('button');
+        btn.textContent = label;
+        btn.onclick = () => sendQuickReply(value);
+        container.appendChild(btn);
+    });
+}
+
+function _dispatch(message) {
+    const { text, quickReplies, scrollTo } = processMessage(message);
+    addMessage('bot', text);
+    updateQuickReplies(quickReplies);
+    if (scrollTo) {
+        setTimeout(() => {
+            const el = document.querySelector(scrollTo);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 400);
+    }
+}
+
+function sendChatbotMessage() {
+    const input = document.getElementById('chatbotInput');
+    const message = input?.value?.trim();
+    if (!message) return;
+    addMessage('user', message);
+    input.value = '';
+    setTimeout(() => _dispatch(message), 400 + Math.random() * 600);
+}
+
+function sendQuickReply(message) {
+    addMessage('user', message);
+    setTimeout(() => _dispatch(message), 400 + Math.random() * 600);
+}
+
+function handleChatbotKeyPress(event) {
+    if (event.key === 'Enter') sendChatbotMessage();
+}
+
+function addMessage(type, content) {
+    const messages = document.getElementById('chatbotMessages');
+    if (!messages) return;
+    const div = document.createElement('div');
+    div.className = `message ${type}-message`;
+    const avatar = type === 'bot' ? '<i class="fas fa-robot"></i>' : '<i class="fas fa-user"></i>';
+    div.innerHTML = `
+        <div class="message-avatar">${avatar}</div>
+        <div class="message-content">
+            <p>${content.replace(/\n/g, '<br>')}</p>
+            <span class="message-time">${new Date().toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' })}</span>
+        </div>
+    `;
+    messages.appendChild(div);
+    messages.scrollTop = messages.scrollHeight;
+}
+
+// ===== Light/Dark Mode Logic =====
+function initTheme() {
+    const savedTheme = localStorage.getItem('sokarTheme');
+    const themeToggleTop = document.getElementById('themeToggleTop');
+    
+    if (savedTheme === 'light') {
+        document.body.classList.add('light-mode');
+        if (themeToggleTop) themeToggleTop.querySelector('i').className = 'fas fa-moon';
+    }
+    
+    if (themeToggleTop) {
+        themeToggleTop.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            localStorage.setItem('sokarTheme', isLight ? 'light' : 'dark');
+            const icon = themeToggleTop.querySelector('i');
+            if (icon) {
+                icon.className = isLight ? 'fas fa-moon' : 'fas fa-sun';
+            }
+        });
+    }
+}
+
+// ===== Scroll to Top Logic =====
+function initScrollToTop() {
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    if (!scrollTopBtn) return;
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            scrollTopBtn.classList.add('show');
+        } else {
+            scrollTopBtn.classList.remove('show');
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    initTheme();
+    initScrollToTop();
+});
+
+</script>
+<!-- Performance & Security Scripts -->
+<script src="js/security.js" defer></script>
+<div class="assistant-pricing-note" data-aos="fade-up">
+    <span>📌 الأسعار متاحة عبر المساعد الذكي</span>
+    بعد الاستشارة نقدم لك العرض الأنسب.
+</div>
+</body>
+</html>

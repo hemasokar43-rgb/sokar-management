@@ -1,0 +1,182 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id         String      @id @default(uuid())
+  email      String      @unique
+  password   String
+  role       UserRole
+  name       String
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+  student    Student?    @relation(fields: [studentId], references: [id])
+  instructor Instructor? @relation(fields: [instructorId], references: [id])
+  studentId  String?
+  instructorId String?
+}
+
+enum UserRole {
+  SUPER_ADMIN
+  ADMIN
+  INSTRUCTOR
+  STUDENT
+  SALES
+}
+
+model Student {
+  id          String       @id @default(uuid())
+  user        User         @relation(fields: [userId], references: [id])
+  userId      String       @unique
+  enrollments Enrollment[]
+  assignments Assignment[]
+  attendance  Attendance[]
+  grades      Grade[]
+  createdAt   DateTime     @default(now())
+}
+
+model Instructor {
+  id        String       @id @default(uuid())
+  user      User         @relation(fields: [userId], references: [id])
+  userId    String       @unique
+  courses   Course[]
+  createdAt DateTime     @default(now())
+}
+
+model Course {
+  id              String       @id @default(uuid())
+  title           String
+  slug            String       @unique
+  description     String
+  category        String
+  language        String
+  price           Float
+  status          CourseStatus @default(PUBLISHED)
+  instructor      Instructor   @relation(fields: [instructorId], references: [id])
+  instructorId    String
+  enrollments     Enrollment[]
+  certificates    Certificate[]
+  createdAt       DateTime     @default(now())
+}
+
+enum CourseStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Enrollment {
+  id         String   @id @default(uuid())
+  student    Student  @relation(fields: [studentId], references: [id])
+  studentId  String
+  course     Course   @relation(fields: [courseId], references: [id])
+  courseId   String
+  status     EnrollmentStatus @default(ACTIVE)
+  progress   Float    @default(0)
+  createdAt  DateTime @default(now())
+}
+
+enum EnrollmentStatus {
+  ACTIVE
+  COMPLETED
+  CANCELLED
+}
+
+model Payment {
+  id            String   @id @default(uuid())
+  student       Student  @relation(fields: [studentId], references: [id])
+  studentId     String
+  amount        Float
+  currency      String  @default("USD")
+  status        PaymentStatus @default(PENDING)
+  provider      String
+  reference     String  @unique
+  createdAt     DateTime @default(now())
+}
+
+enum PaymentStatus {
+  PENDING
+  SUCCEEDED
+  FAILED
+  REFUNDED
+}
+
+model Certificate {
+  id             String   @id @default(uuid())
+  course         Course   @relation(fields: [courseId], references: [id])
+  courseId       String
+  student        Student  @relation(fields: [studentId], references: [id])
+  studentId      String
+  issuedAt       DateTime @default(now())
+  certificateUrl String
+  qrCode         String
+  template       String
+}
+
+model Lead {
+  id           String   @id @default(uuid())
+  fullName     String
+  email        String
+  phone        String
+  source       String
+  status       LeadStatus @default(NEW)
+  notes        String?
+  createdAt    DateTime @default(now())
+}
+
+enum LeadStatus {
+  NEW
+  CONTACTED
+  QUALIFIED
+  CONVERTED
+  LOST
+}
+
+model ActivityLog {
+  id          String   @id @default(uuid())
+  userId      String
+  action      String
+  resource    String
+  metadata    Json?
+  createdAt   DateTime @default(now())
+}
+
+model Attendance {
+  id         String   @id @default(uuid())
+  student    Student  @relation(fields: [studentId], references: [id])
+  studentId  String
+  date       DateTime
+  status     AttendanceStatus
+}
+
+enum AttendanceStatus {
+  PRESENT
+  ABSENT
+  EXCUSED
+}
+
+model Assignment {
+  id         String   @id @default(uuid())
+  student    Student  @relation(fields: [studentId], references: [id])
+  studentId  String
+  title      String
+  fileUrl    String
+  submittedAt DateTime?
+  grade      Float?
+}
+
+model Grade {
+  id         String   @id @default(uuid())
+  student    Student  @relation(fields: [studentId], references: [id])
+  studentId  String
+  course     Course   @relation(fields: [courseId], references: [id])
+  courseId   String
+  value      Float
+  remark     String?
+  createdAt  DateTime @default(now())
+}

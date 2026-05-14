@@ -1,0 +1,31 @@
+# Robots.txt for SokarManagement
+# Allow search engines to crawl the site
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /css/
+Allow: /js/
+Allow: /assets/
+Allow: /images/
+Allow: /sitemap.xml
+
+Disallow: /.git/
+Disallow: /.vscode/
+Disallow: /.env
+Disallow: /node_modules/
+Disallow: /*.backup
+Disallow: /*.rar
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: file:///sitemap.xml
