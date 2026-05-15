@@ -1,0 +1,60 @@
+/* SokarMangment design tokens and base reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #000000;
+            --primary-dark: #111111;
+            --secondary: #1a1a1a;
+            --accent: #2c2c2c;
+            --accent-light: #3a3a3a;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --dark: #0a0a0a;
+            --light: #f8fafc;
+            --gray: #9ca3af;
+            --gray-light: #374151;
+            --gradient-1: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            --shadow-sm: 0 2px 4px rgba(0,0,0,0.5);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.6);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.7);
+            --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.8);
+            --radius-md: 1rem;
+            --radius-lg: 1.5rem;
+            --ps-blue: #003791;
+            --ps-gradient: linear-gradient(135deg, #003791 0%, #1a5db0 100%);
+        }
+        :root {
+    --neon-cyan: #00e5ff;
+    --neon-blue: #3b82f6;
+    --neon-violet: #8b5cf6;
+    --surface-glass: rgba(7, 12, 28, 0.72);
+    --surface-glass-strong: rgba(8, 14, 32, 0.88);
+    --border-glow: rgba(0, 229, 255, 0.28);
+    --text-soft: rgba(255, 255, 255, 0.76);
+    --container: min(1180px, calc(100% - 32px));
+    --ease-premium: cubic-bezier(.2,.8,.2,1);
+}
+html {
+    scroll-behavior: smooth;
+    text-size-adjust: 100%;
+}
+body {
+    font-family: 'Cairo', 'Inter', sans-serif;
+    background: #020611;
+    color: #fff;
+    direction: rtl;
+    line-height: 1.5;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+img, video {
+    max-width: 100%;
+}
+img {
+    content-visibility: auto;
+}
+::selection {
+    background: rgba(0, 229, 255, 0.28);
+    color: #ffffff;
+}

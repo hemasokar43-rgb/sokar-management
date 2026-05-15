@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#020611"/>
+      <stop offset="0.45" stop-color="#061530"/>
+      <stop offset="1" stop-color="#02040B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="263" y1="978" x2="1692" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#00D4FF"/>
+      <stop offset="0.56" stop-color="#2F7DFF"/>
+      <stop offset="1" stop-color="#00D4FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#123B78" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#061127" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.05 0 0 0 0 0.6 0 0 0 0 1 0 0 0 0.75 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.7" fill="#2C8CFF" opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect x="1020" y="50" width="760" height="360" fill="url(#dots)" opacity="0.4"/>
+
+  <g opacity="0.34" stroke="#0B6CFF" stroke-width="1.2">
+    <path d="M0 856 C383 738 623 694 961 710 C1277 724 1517 644 1920 459"/>
+    <path d="M0 923 C409 789 624 758 946 772 C1279 788 1541 704 1920 512"/>
+    <path d="M0 991 C421 845 633 821 945 835 C1273 850 1538 766 1920 568"/>
+    <path d="M264 1080 L702 583"/>
+    <path d="M509 1080 L846 557"/>
+    <path d="M786 1080 L986 543"/>
+    <path d="M1079 1080 L1145 555"/>
+    <path d="M1391 1080 L1294 590"/>
+    <path d="M1704 1080 L1434 642"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <path d="M250 980 C537 837 787 813 1036 818 C1293 823 1507 745 1724 590" stroke="url(#line)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M122 901 C436 792 715 748 972 756 C1243 765 1455 688 1697 506" stroke="#00D4FF" stroke-width="2.4" opacity="0.52"/>
+    <path d="M148 1017 C495 861 768 852 1063 862 C1319 870 1538 795 1815 615" stroke="#326BFF" stroke-width="2.8" opacity="0.46"/>
+  </g>
+
+  <g transform="translate(1270 216) skewY(-13)" opacity="0.9">
+    <rect x="0" y="0" width="300" height="176" rx="18" fill="url(#panel)" stroke="#27D8FF" stroke-width="2"/>
+    <rect x="24" y="28" width="180" height="14" rx="7" fill="#9BEFFF" opacity="0.9"/>
+    <rect x="24" y="61" width="245" height="10" rx="5" fill="#2D8DFF" opacity="0.65"/>
+    <rect x="24" y="86" width="216" height="10" rx="5" fill="#2D8DFF" opacity="0.42"/>
+    <rect x="24" y="119" width="54" height="32" rx="7" fill="#00D4FF" opacity="0.85"/>
+    <rect x="93" y="119" width="54" height="32" rx="7" fill="#326BFF" opacity="0.72"/>
+    <rect x="162" y="119" width="54" height="32" rx="7" fill="#7C3AED" opacity="0.62"/>
+  </g>
+
+  <g transform="translate(326 282) skewY(11)" opacity="0.74">
+    <rect x="0" y="0" width="255" height="148" rx="18" fill="#06142D" stroke="#1FAEFF" stroke-width="1.6"/>
+    <rect x="28" y="26" width="80" height="96" rx="10" fill="#0D2A58" stroke="#78E7FF"/>
+    <rect x="126" y="30" width="90" height="10" rx="5" fill="#78E7FF"/>
+    <rect x="126" y="56" width="71" height="10" rx="5" fill="#3178FF" opacity="0.85"/>
+    <rect x="126" y="82" width="102" height="10" rx="5" fill="#3178FF" opacity="0.55"/>
+  </g>
+
+  <g opacity="0.72" filter="url(#glow)">
+    <path d="M1179 163 A247 247 0 1 1 1178.5 162.9" stroke="#155CFF" stroke-width="2" opacity="0.35"/>
+    <path d="M1179 211 A199 199 0 1 1 1178.5 210.9" stroke="#00D4FF" stroke-width="1.4" opacity="0.36"/>
+    <path d="M1179 258 A151 151 0 1 1 1178.5 257.9" stroke="#1FAEFF" stroke-width="1" opacity="0.28"/>
+  </g>
+</svg>
